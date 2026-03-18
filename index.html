@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8"/>
 <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-<title>BYCORE &#8212; Deine digitale Heimat</title>
+<title>BYCORE V2 &#8212; Dein digitales Hauptquartier</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300;1,400&family=Outfit:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
 <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
@@ -246,7 +246,7 @@ section{position:relative;z-index:2}
 .sw.rlit{color:var(--red2)}
 
 /* FEATURES PINNED */
-#features-pin{height:700vh}
+#features-pin{height:1100vh}
 .features-sticky{position:sticky;top:0;height:100vh;display:flex;align-items:center;overflow:hidden}
 .features-inner{max-width:1300px;width:100%;margin:0 auto;padding:0 60px;display:grid;grid-template-columns:380px 1fr;gap:60px;align-items:center}
 .feat-counter{font-family:var(--mono);font-size:11px;letter-spacing:.2em;color:var(--red2);margin-bottom:22px;text-transform:uppercase}
@@ -256,8 +256,8 @@ section{position:relative;z-index:2}
 .feat-nav{display:flex;gap:8px;margin-top:36px}
 .feat-dot{width:6px;height:6px;border-radius:50%;background:var(--muted2);cursor:none;transition:background .3s,transform .3s}
 .feat-dot.on{background:var(--red2);transform:scale(1.4)}
-.features-right{position:relative;height:480px;display:flex;align-items:center;justify-content:center}
-.feat-mockup{position:absolute;width:100%;max-width:720px;border-radius:10px;overflow:hidden;border:1px solid #ffffff10;background:#0f0808;box-shadow:0 30px 80px #00000065;opacity:0;transform:translateX(30px) scale(.97);transition:opacity .45s ease,transform .45s ease;flex-direction:column;display:flex}
+.features-right{position:relative;height:600px;display:flex;align-items:center;justify-content:center}
+.feat-mockup{position:absolute;width:100%;max-width:920px;border-radius:10px;overflow:hidden;border:1px solid #ffffff10;background:#0f0808;box-shadow:0 30px 80px #00000065;opacity:0;transform:translateX(30px) scale(.97);transition:opacity .45s ease,transform .45s ease;flex-direction:column;display:flex}
 .feat-mockup.show{opacity:1;transform:translateX(0) scale(1)}
 
 /* WHY */
@@ -310,7 +310,7 @@ footer{padding:56px 60px;border-top:1px solid var(--border);display:flex;align-i
 .foot-links a:hover{color:var(--text)}
 .foot-copy{font-size:10px;color:var(--muted2);font-family:var(--mono)}
 body::after{content:'';position:fixed;inset:0;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.03'/%3E%3C/svg%3E");pointer-events:none;z-index:9990;opacity:.5}
-@media(max-width:768px){nav{padding:16px 20px}.nav-links{display:none}.features-inner{grid-template-columns:1fr;padding:0 24px;gap:36px}.why-grid{grid-template-columns:1fr}#why,#v2{padding:80px 24px}footer{flex-direction:column;text-align:center;padding:40px 24px}.foot-links{justify-content:center}}
+@media(max-width:768px){nav{padding:16px 20px}.nav-links{display:none}.features-inner{grid-template-columns:1fr;padding:0 24px;gap:36px}.why-grid{grid-template-columns:1fr}#why,#v2{padding:80px 24px}#app-preview{padding:80px 24px!important}.preview-grid{grid-template-columns:1fr!important}footer{flex-direction:column;text-align:center;padding:40px 24px}.foot-links{justify-content:center}}
 
 /* ── PRICING ── */
 #pricing{padding:160px 24px;text-align:center;position:relative;overflow:hidden}
@@ -411,18 +411,19 @@ body::after{content:'';position:fixed;inset:0;background-image:url("data:image/s
   <div class="nav-links">
     <a href="#features-pin">Features</a>
     <a href="#why">Warum BYCORE</a>
-    <a href="#waitlist">V2 Waitlist</a>
+    <a href="#waitlist">V3 Waitlist</a>
     <a href="#pricing" class="nav-dl">Jetzt kaufen</a>
   </div>
 </nav>
 
 <section id="hero">
-  <div class="hero-eyebrow" id="heroEyebrow">Version 1.0 &mdash; Windows Desktop App</div>
+  <div style="display:inline-block;background:var(--red);color:var(--text);font-family:var(--mono);font-size:11px;font-weight:500;letter-spacing:.12em;padding:6px 16px;border-radius:20px;margin-bottom:20px;text-transform:uppercase;opacity:0;transform:translateY(16px)" class="hero-badge">V2 &mdash; Jetzt verf&uuml;gbar</div>
+  <div class="hero-eyebrow" id="heroEyebrow">Version 2.0 &mdash; Windows Desktop App</div>
   <h1 class="hero-h1">
-    <span class="word">Deine</span> <span class="word">digitale</span> <span class="word red">Heimat.</span><br>
-    <span class="word">Immer</span> <span class="word red">bereit.</span>
+    <span class="word">Dein</span> <span class="word">digitales</span> <span class="word red">Hauptquartier.</span><br>
+    <span class="word">Neu</span> <span class="word red">gedacht.</span>
   </h1>
-  <p class="hero-sub" id="heroSub">BYCORE vereint alles, was du t&auml;glich brauchst &mdash; in einer blitzschnellen, privaten Desktop-App. Kein Cloud-Zwang. Keine Ablenkung. Nur du und deine Daten.</p>
+  <p class="hero-sub" id="heroSub">BYCORE V2 bringt ein vollst&auml;ndiges Office-Paket, Cloud-Sync, Pomodoro-Timer mit Habits und noch mehr &mdash; alles in einer App.</p>
   <div class="hero-btns" id="heroBtns">
     <a href="#pricing" class="btn-main"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>Jetzt kaufen</a>
     <a href="#features-pin" class="btn-ghost">Features entdecken <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
@@ -445,7 +446,7 @@ body::after{content:'';position:fixed;inset:0;background-image:url("data:image/s
               <div class="sb-avatar">M</div>
               <div class="sb-user-info"><div class="sb-username">max.mustermann</div><div class="sb-status">Angemeldet</div></div>
             </div>
-            <div class="sb-version">BYCORE v1.0 &middot; Dein digitales Hauptquartier</div>
+            <div class="sb-version">BYCORE v2.0 &middot; Dein digitales Hauptquartier</div>
           </div>
         </div>
         <div class="app-content">
@@ -509,13 +510,15 @@ body::after{content:'';position:fixed;inset:0;background-image:url("data:image/s
   <div class="features-sticky">
     <div class="features-inner">
       <div>
-        <div class="feat-counter" id="featCounter">01 / 06</div>
+        <div class="feat-counter" id="featCounter">01 / 10</div>
         <h2 class="feat-title" id="featTitle">Dashboard</h2>
         <p class="feat-desc" id="featDesc">Dein t&auml;glicher &Uuml;berblick. Wetter, Termine, Tasks, Notizen und Quick Actions &mdash; alles auf einen Blick.</p>
         <span class="feat-tag" id="featTag">HOME BASE</span>
         <div class="feat-nav">
           <div class="feat-dot on"></div><div class="feat-dot"></div><div class="feat-dot"></div>
           <div class="feat-dot"></div><div class="feat-dot"></div><div class="feat-dot"></div>
+          <div class="feat-dot"></div><div class="feat-dot"></div><div class="feat-dot"></div>
+          <div class="feat-dot"></div>
         </div>
       </div>
       <div class="features-right">
@@ -523,7 +526,7 @@ body::after{content:'';position:fixed;inset:0;background-image:url("data:image/s
         <!-- MOCK 0: DASHBOARD -->
         <div class="feat-mockup show" id="mock0">
           <div class="app-titlebar"><div class="app-dots"><div class="dot dr"></div><div class="dot dy"></div><div class="dot dg"></div></div><div class="app-title">BYCORE &mdash; Dashboard</div></div>
-          <div class="app-wrap" style="height:400px">
+          <div class="app-wrap" style="height:520px">
             <div class="app-sidebar" style="width:150px">
               <div class="sb-logo"><div class="sb-logo-box">B</div><div class="sb-logo-text">BYCORE</div></div>
               <div class="sb-section">HOME</div>
@@ -532,7 +535,15 @@ body::after{content:'';position:fixed;inset:0;background-image:url("data:image/s
               <div class="sb-item"><div class="sb-item-icon">&#128196;</div>Notizen</div>
               <div class="sb-item"><div class="sb-item-icon">&#9989;</div>Tasks</div>
               <div class="sb-item"><div class="sb-item-icon">&#128197;</div>Kalender</div>
-              <div class="sb-item"><div class="sb-item-icon">&#128193;</div>File Manager</div>
+              <div class="sb-section" style="margin-top:6px">OFFICE</div>
+              <div class="sb-item"><div class="sb-item-icon">&#128221;</div>Text</div>
+              <div class="sb-item"><div class="sb-item-icon">&#128202;</div>Tabellen</div>
+              <div class="sb-item"><div class="sb-item-icon">&#128253;</div>Folien</div>
+              <div class="sb-section" style="margin-top:6px">TOOLS</div>
+              <div class="sb-item"><div class="sb-item-icon">&#9202;</div>Pomodoro</div>
+              <div class="sb-item"><div class="sb-item-icon">&#128425;</div>Rechner</div>
+              <div class="sb-section" style="margin-top:6px">EINSTELLUNGEN</div>
+              <div class="sb-item"><div class="sb-item-icon">&#9881;</div>Settings</div>
             </div>
             <div class="app-content">
               <div class="dash-header" style="padding:12px 14px">
@@ -567,7 +578,7 @@ body::after{content:'';position:fixed;inset:0;background-image:url("data:image/s
         <!-- MOCK 1: NOTIZEN -->
         <div class="feat-mockup" id="mock1">
           <div class="app-titlebar"><div class="app-dots"><div class="dot dr"></div><div class="dot dy"></div><div class="dot dg"></div></div><div class="app-title">BYCORE &mdash; Notizen</div></div>
-          <div class="app-wrap" style="height:400px">
+          <div class="app-wrap" style="height:520px">
             <div class="app-sidebar" style="width:150px">
               <div class="sb-logo"><div class="sb-logo-box">B</div><div class="sb-logo-text">BYCORE</div></div>
               <div class="sb-section">HOME</div>
@@ -576,7 +587,15 @@ body::after{content:'';position:fixed;inset:0;background-image:url("data:image/s
               <div class="sb-item active"><div class="sb-item-icon">&#128196;</div>Notizen</div>
               <div class="sb-item"><div class="sb-item-icon">&#9989;</div>Tasks</div>
               <div class="sb-item"><div class="sb-item-icon">&#128197;</div>Kalender</div>
-              <div class="sb-item"><div class="sb-item-icon">&#128193;</div>File Manager</div>
+              <div class="sb-section" style="margin-top:6px">OFFICE</div>
+              <div class="sb-item"><div class="sb-item-icon">&#128221;</div>Text</div>
+              <div class="sb-item"><div class="sb-item-icon">&#128202;</div>Tabellen</div>
+              <div class="sb-item"><div class="sb-item-icon">&#128253;</div>Folien</div>
+              <div class="sb-section" style="margin-top:6px">TOOLS</div>
+              <div class="sb-item"><div class="sb-item-icon">&#9202;</div>Pomodoro</div>
+              <div class="sb-item"><div class="sb-item-icon">&#128425;</div>Rechner</div>
+              <div class="sb-section" style="margin-top:6px">EINSTELLUNGEN</div>
+              <div class="sb-item"><div class="sb-item-icon">&#9881;</div>Settings</div>
             </div>
             <div class="app-content">
               <div class="notes-wrap">
@@ -614,7 +633,7 @@ body::after{content:'';position:fixed;inset:0;background-image:url("data:image/s
         <!-- MOCK 3: TASKS -->
         <div class="feat-mockup" id="mock2">
           <div class="app-titlebar"><div class="app-dots"><div class="dot dr"></div><div class="dot dy"></div><div class="dot dg"></div></div><div class="app-title">BYCORE &mdash; Task Manager</div></div>
-          <div class="app-wrap" style="height:400px">
+          <div class="app-wrap" style="height:520px">
             <div class="app-sidebar" style="width:150px">
               <div class="sb-logo"><div class="sb-logo-box">B</div><div class="sb-logo-text">BYCORE</div></div>
               <div class="sb-section">HOME</div>
@@ -623,7 +642,15 @@ body::after{content:'';position:fixed;inset:0;background-image:url("data:image/s
               <div class="sb-item"><div class="sb-item-icon">&#128196;</div>Notizen</div>
               <div class="sb-item active"><div class="sb-item-icon">&#9989;</div>Tasks</div>
               <div class="sb-item"><div class="sb-item-icon">&#128197;</div>Kalender</div>
-              <div class="sb-item"><div class="sb-item-icon">&#128193;</div>File Manager</div>
+              <div class="sb-section" style="margin-top:6px">OFFICE</div>
+              <div class="sb-item"><div class="sb-item-icon">&#128221;</div>Text</div>
+              <div class="sb-item"><div class="sb-item-icon">&#128202;</div>Tabellen</div>
+              <div class="sb-item"><div class="sb-item-icon">&#128253;</div>Folien</div>
+              <div class="sb-section" style="margin-top:6px">TOOLS</div>
+              <div class="sb-item"><div class="sb-item-icon">&#9202;</div>Pomodoro</div>
+              <div class="sb-item"><div class="sb-item-icon">&#128425;</div>Rechner</div>
+              <div class="sb-section" style="margin-top:6px">EINSTELLUNGEN</div>
+              <div class="sb-item"><div class="sb-item-icon">&#9881;</div>Settings</div>
             </div>
             <div class="app-content">
               <div class="tasks-header">
@@ -667,7 +694,7 @@ body::after{content:'';position:fixed;inset:0;background-image:url("data:image/s
         <!-- MOCK 2: KALENDER -->
         <div class="feat-mockup" id="mock3">
           <div class="app-titlebar"><div class="app-dots"><div class="dot dr"></div><div class="dot dy"></div><div class="dot dg"></div></div><div class="app-title">BYCORE &mdash; Kalender</div></div>
-          <div class="app-wrap" style="height:400px">
+          <div class="app-wrap" style="height:520px">
             <div class="app-sidebar" style="width:150px">
               <div class="sb-logo"><div class="sb-logo-box">B</div><div class="sb-logo-text">BYCORE</div></div>
               <div class="sb-section">HOME</div>
@@ -676,7 +703,15 @@ body::after{content:'';position:fixed;inset:0;background-image:url("data:image/s
               <div class="sb-item"><div class="sb-item-icon">&#128196;</div>Notizen</div>
               <div class="sb-item"><div class="sb-item-icon">&#9989;</div>Tasks</div>
               <div class="sb-item active"><div class="sb-item-icon">&#128197;</div>Kalender</div>
-              <div class="sb-item"><div class="sb-item-icon">&#128193;</div>File Manager</div>
+              <div class="sb-section" style="margin-top:6px">OFFICE</div>
+              <div class="sb-item"><div class="sb-item-icon">&#128221;</div>Text</div>
+              <div class="sb-item"><div class="sb-item-icon">&#128202;</div>Tabellen</div>
+              <div class="sb-item"><div class="sb-item-icon">&#128253;</div>Folien</div>
+              <div class="sb-section" style="margin-top:6px">TOOLS</div>
+              <div class="sb-item"><div class="sb-item-icon">&#9202;</div>Pomodoro</div>
+              <div class="sb-item"><div class="sb-item-icon">&#128425;</div>Rechner</div>
+              <div class="sb-section" style="margin-top:6px">EINSTELLUNGEN</div>
+              <div class="sb-item"><div class="sb-item-icon">&#9881;</div>Settings</div>
             </div>
             <div class="app-content">
               <div class="cal-header">
@@ -708,10 +743,10 @@ body::after{content:'';position:fixed;inset:0;background-image:url("data:image/s
           </div>
         </div>
 
-        <!-- MOCK 4: FILE MANAGER -->
+        <!-- MOCK 4: TEXTVERARBEITUNG -->
         <div class="feat-mockup" id="mock4">
-          <div class="app-titlebar"><div class="app-dots"><div class="dot dr"></div><div class="dot dy"></div><div class="dot dg"></div></div><div class="app-title">BYCORE &mdash; File Manager</div></div>
-          <div class="app-wrap" style="height:400px">
+          <div class="app-titlebar"><div class="app-dots"><div class="dot dr"></div><div class="dot dy"></div><div class="dot dg"></div></div><div class="app-title">BYCORE &mdash; Textverarbeitung</div></div>
+          <div class="app-wrap" style="height:520px">
             <div class="app-sidebar" style="width:150px">
               <div class="sb-logo"><div class="sb-logo-box">B</div><div class="sb-logo-text">BYCORE</div></div>
               <div class="sb-section">HOME</div>
@@ -720,36 +755,108 @@ body::after{content:'';position:fixed;inset:0;background-image:url("data:image/s
               <div class="sb-item"><div class="sb-item-icon">&#128196;</div>Notizen</div>
               <div class="sb-item"><div class="sb-item-icon">&#9989;</div>Tasks</div>
               <div class="sb-item"><div class="sb-item-icon">&#128197;</div>Kalender</div>
-              <div class="sb-item active"><div class="sb-item-icon">&#128193;</div>File Manager</div>
+              <div class="sb-section" style="margin-top:6px">OFFICE</div>
+              <div class="sb-item active"><div class="sb-item-icon">&#128221;</div>Text</div>
+              <div class="sb-item"><div class="sb-item-icon">&#128202;</div>Tabellen</div>
+              <div class="sb-item"><div class="sb-item-icon">&#128253;</div>Folien</div>
+              <div class="sb-section" style="margin-top:6px">TOOLS</div>
+              <div class="sb-item"><div class="sb-item-icon">&#9202;</div>Pomodoro</div>
+              <div class="sb-item"><div class="sb-item-icon">&#128425;</div>Rechner</div>
+              <div class="sb-section" style="margin-top:6px">EINSTELLUNGEN</div>
+              <div class="sb-item"><div class="sb-item-icon">&#9881;</div>Settings</div>
             </div>
             <div class="app-content">
-              <div class="files-header">
-                <div class="files-title">&#128193; File Manager</div>
-                <div class="files-add-btn">+ Favorit hinzuf&uuml;gen</div>
-              </div>
-              <div class="files-body">
-                <div class="files-section-label">Favoriten</div>
-                <div class="files-favorites">
-                  <div class="file-fav-card"><div class="file-fav-icon">&#128193;</div><div class="file-fav-name">Projekte</div></div>
-                  <div class="file-fav-card"><div class="file-fav-icon">&#128193;</div><div class="file-fav-name">Designs</div></div>
-                  <div class="file-fav-card"><div class="file-fav-icon">&#128193;</div><div class="file-fav-name">Dokumente</div></div>
+              <div style="padding:10px 14px;border-bottom:1px solid var(--border2);display:flex;align-items:center;gap:8px;font-size:8px;color:var(--muted2)">
+                <div style="font-size:10px;font-weight:600;color:var(--text)">&#128221; Textverarbeitung</div>
+                <div style="margin-left:auto;display:flex;gap:6px">
+                  <div style="background:var(--card2);padding:3px 8px;border-radius:4px;border:1px solid var(--border2);cursor:pointer"><b>B</b></div>
+                  <div style="background:var(--card2);padding:3px 8px;border-radius:4px;border:1px solid var(--border2);cursor:pointer"><i>I</i></div>
+                  <div style="background:var(--card2);padding:3px 8px;border-radius:4px;border:1px solid var(--border2);cursor:pointer"><u>U</u></div>
+                  <div style="background:var(--card2);padding:3px 8px;border-radius:4px;border:1px solid var(--border2);cursor:pointer">H1</div>
+                  <div style="background:var(--card2);padding:3px 8px;border-radius:4px;border:1px solid var(--border2);cursor:pointer">H2</div>
+                  <div style="background:var(--card2);padding:3px 8px;border-radius:4px;border:1px solid var(--border2);cursor:pointer">&#128206;</div>
                 </div>
-                <div class="files-quick-label">Schnellzugriff</div>
-                <div class="files-quick-grid">
-                  <div class="file-quick"><div class="file-quick-icon">&#128444;</div><div class="file-quick-name">Desktop</div></div>
-                  <div class="file-quick"><div class="file-quick-icon">&#128229;</div><div class="file-quick-name">Downloads</div></div>
-                  <div class="file-quick"><div class="file-quick-icon">&#128247;</div><div class="file-quick-name">Bilder</div></div>
-                  <div class="file-quick"><div class="file-quick-icon">&#127911;</div><div class="file-quick-name">Musik</div></div>
+              </div>
+              <div style="padding:20px 30px;font-size:9px;line-height:1.7;color:var(--text)">
+                <div style="font-size:14px;font-weight:700;margin-bottom:8px">Projektdokumentation</div>
+                <div style="font-size:10px;font-weight:600;margin-bottom:4px;color:var(--red)">1. Einleitung</div>
+                <div style="margin-bottom:10px">Dieses Dokument beschreibt die technische Architektur und die geplanten Features f&uuml;r BYCORE V2. Es dient als Grundlage f&uuml;r die weitere Entwicklung.</div>
+                <div style="font-size:10px;font-weight:600;margin-bottom:4px;color:var(--red)">2. Technologie-Stack</div>
+                <div>&#8226; Frontend: Tauri v2 + WebView<br>&#8226; Backend: Rust<br>&#8226; Datenbank: SQLite<br>&#8226; Styling: Custom CSS</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- MOCK 5: TABELLEN -->
+        <div class="feat-mockup" id="mock5">
+          <div class="app-titlebar"><div class="app-dots"><div class="dot dr"></div><div class="dot dy"></div><div class="dot dg"></div></div><div class="app-title">BYCORE &mdash; Tabellen</div></div>
+          <div class="app-wrap" style="height:520px">
+            <div class="app-sidebar" style="width:150px">
+              <div class="sb-logo"><div class="sb-logo-box">B</div><div class="sb-logo-text">BYCORE</div></div>
+              <div class="sb-section">HOME</div>
+              <div class="sb-item"><div class="sb-item-icon">&#9635;</div>Dashboard</div>
+              <div class="sb-section" style="margin-top:6px">PRODUKTIVIT&Auml;T</div>
+              <div class="sb-item"><div class="sb-item-icon">&#128196;</div>Notizen</div>
+              <div class="sb-item"><div class="sb-item-icon">&#9989;</div>Tasks</div>
+              <div class="sb-item"><div class="sb-item-icon">&#128197;</div>Kalender</div>
+              <div class="sb-section" style="margin-top:6px">OFFICE</div>
+              <div class="sb-item"><div class="sb-item-icon">&#128221;</div>Text</div>
+              <div class="sb-item active"><div class="sb-item-icon">&#128202;</div>Tabellen</div>
+              <div class="sb-item"><div class="sb-item-icon">&#128253;</div>Folien</div>
+              <div class="sb-section" style="margin-top:6px">TOOLS</div>
+              <div class="sb-item"><div class="sb-item-icon">&#9202;</div>Pomodoro</div>
+              <div class="sb-item"><div class="sb-item-icon">&#128425;</div>Rechner</div>
+              <div class="sb-section" style="margin-top:6px">EINSTELLUNGEN</div>
+              <div class="sb-item"><div class="sb-item-icon">&#9881;</div>Settings</div>
+            </div>
+            <div class="app-content">
+              <div style="padding:10px 14px;border-bottom:1px solid var(--border2);display:flex;align-items:center;gap:8px">
+                <div style="font-size:10px;font-weight:600;color:var(--text)">&#128202; Tabellen</div>
+                <div style="margin-left:auto;font-size:8px;background:var(--red);color:#fff;padding:3px 10px;border-radius:4px">+ Neue Tabelle</div>
+              </div>
+              <div style="padding:0">
+                <div style="display:grid;grid-template-columns:30px repeat(5,1fr);font-size:8px;text-align:center">
+                  <div style="padding:6px;background:var(--bg2);border-bottom:1px solid var(--border2);border-right:1px solid var(--border2)"></div>
+                  <div style="padding:6px;background:var(--bg2);border-bottom:1px solid var(--border2);border-right:1px solid var(--border2);font-weight:600;color:var(--muted2)">A</div>
+                  <div style="padding:6px;background:var(--bg2);border-bottom:1px solid var(--border2);border-right:1px solid var(--border2);font-weight:600;color:var(--muted2)">B</div>
+                  <div style="padding:6px;background:var(--bg2);border-bottom:1px solid var(--border2);border-right:1px solid var(--border2);font-weight:600;color:var(--muted2)">C</div>
+                  <div style="padding:6px;background:var(--bg2);border-bottom:1px solid var(--border2);border-right:1px solid var(--border2);font-weight:600;color:var(--muted2)">D</div>
+                  <div style="padding:6px;background:var(--bg2);border-bottom:1px solid var(--border2);font-weight:600;color:var(--muted2)">E</div>
+                  <div style="padding:6px;background:var(--bg2);border-bottom:1px solid var(--border2);border-right:1px solid var(--border2);font-weight:600;color:var(--muted2)">1</div>
+                  <div style="padding:6px;border-bottom:1px solid var(--border2);border-right:1px solid var(--border2);color:var(--text);font-weight:600">Produkt</div>
+                  <div style="padding:6px;border-bottom:1px solid var(--border2);border-right:1px solid var(--border2);color:var(--text);font-weight:600">Menge</div>
+                  <div style="padding:6px;border-bottom:1px solid var(--border2);border-right:1px solid var(--border2);color:var(--text);font-weight:600">Preis</div>
+                  <div style="padding:6px;border-bottom:1px solid var(--border2);border-right:1px solid var(--border2);color:var(--text);font-weight:600">Gesamt</div>
+                  <div style="padding:6px;border-bottom:1px solid var(--border2);color:var(--text);font-weight:600">Status</div>
+                  <div style="padding:6px;background:var(--bg2);border-bottom:1px solid var(--border2);border-right:1px solid var(--border2);font-weight:600;color:var(--muted2)">2</div>
+                  <div style="padding:6px;border-bottom:1px solid var(--border2);border-right:1px solid var(--border2);color:var(--text)">Laptop</div>
+                  <div style="padding:6px;border-bottom:1px solid var(--border2);border-right:1px solid var(--border2);color:var(--text)">2</div>
+                  <div style="padding:6px;border-bottom:1px solid var(--border2);border-right:1px solid var(--border2);color:var(--text)">999&euro;</div>
+                  <div style="padding:6px;border-bottom:1px solid var(--border2);border-right:1px solid var(--border2);color:var(--red);font-weight:600">1.998&euro;</div>
+                  <div style="padding:6px;border-bottom:1px solid var(--border2);color:#4ade80;font-size:7px">&#9679; Bestellt</div>
+                  <div style="padding:6px;background:var(--bg2);border-bottom:1px solid var(--border2);border-right:1px solid var(--border2);font-weight:600;color:var(--muted2)">3</div>
+                  <div style="padding:6px;border-bottom:1px solid var(--border2);border-right:1px solid var(--border2);color:var(--text)">Monitor</div>
+                  <div style="padding:6px;border-bottom:1px solid var(--border2);border-right:1px solid var(--border2);color:var(--text)">3</div>
+                  <div style="padding:6px;border-bottom:1px solid var(--border2);border-right:1px solid var(--border2);color:var(--text)">349&euro;</div>
+                  <div style="padding:6px;border-bottom:1px solid var(--border2);border-right:1px solid var(--border2);color:var(--red);font-weight:600">1.047&euro;</div>
+                  <div style="padding:6px;border-bottom:1px solid var(--border2);color:#facc15;font-size:7px">&#9679; Offen</div>
+                  <div style="padding:6px;background:var(--bg2);border-bottom:1px solid var(--border2);border-right:1px solid var(--border2);font-weight:600;color:var(--muted2)">4</div>
+                  <div style="padding:6px;border-bottom:1px solid var(--border2);border-right:1px solid var(--border2);color:var(--text)">Tastatur</div>
+                  <div style="padding:6px;border-bottom:1px solid var(--border2);border-right:1px solid var(--border2);color:var(--text)">5</div>
+                  <div style="padding:6px;border-bottom:1px solid var(--border2);border-right:1px solid var(--border2);color:var(--text)">89&euro;</div>
+                  <div style="padding:6px;border-bottom:1px solid var(--border2);border-right:1px solid var(--border2);color:var(--red);font-weight:600">445&euro;</div>
+                  <div style="padding:6px;border-bottom:1px solid var(--border2);color:#4ade80;font-size:7px">&#9679; Bestellt</div>
                 </div>
               </div>
             </div>
           </div>
         </div>
 
-        <!-- MOCK 5: SETTINGS -->
-        <div class="feat-mockup" id="mock5">
-          <div class="app-titlebar"><div class="app-dots"><div class="dot dr"></div><div class="dot dy"></div><div class="dot dg"></div></div><div class="app-title">BYCORE &mdash; Settings</div></div>
-          <div class="app-wrap" style="height:400px">
+        <!-- MOCK 6: PR&Auml;SENTATIONEN -->
+        <div class="feat-mockup" id="mock6">
+          <div class="app-titlebar"><div class="app-dots"><div class="dot dr"></div><div class="dot dy"></div><div class="dot dg"></div></div><div class="app-title">BYCORE &mdash; Pr&auml;sentationen</div></div>
+          <div class="app-wrap" style="height:520px">
             <div class="app-sidebar" style="width:150px">
               <div class="sb-logo"><div class="sb-logo-box">B</div><div class="sb-logo-text">BYCORE</div></div>
               <div class="sb-section">HOME</div>
@@ -758,37 +865,202 @@ body::after{content:'';position:fixed;inset:0;background-image:url("data:image/s
               <div class="sb-item"><div class="sb-item-icon">&#128196;</div>Notizen</div>
               <div class="sb-item"><div class="sb-item-icon">&#9989;</div>Tasks</div>
               <div class="sb-item"><div class="sb-item-icon">&#128197;</div>Kalender</div>
-              <div class="sb-item"><div class="sb-item-icon">&#128193;</div>File Manager</div>
-              <div class="sb-bottom" style="padding-top:8px">
-                <div class="sb-item active" style="padding:6px 0"><div class="sb-item-icon">&#9881;</div>Settings</div>
+              <div class="sb-section" style="margin-top:6px">OFFICE</div>
+              <div class="sb-item"><div class="sb-item-icon">&#128221;</div>Text</div>
+              <div class="sb-item"><div class="sb-item-icon">&#128202;</div>Tabellen</div>
+              <div class="sb-item active"><div class="sb-item-icon">&#128253;</div>Folien</div>
+              <div class="sb-section" style="margin-top:6px">TOOLS</div>
+              <div class="sb-item"><div class="sb-item-icon">&#9202;</div>Pomodoro</div>
+              <div class="sb-item"><div class="sb-item-icon">&#128425;</div>Rechner</div>
+              <div class="sb-section" style="margin-top:6px">EINSTELLUNGEN</div>
+              <div class="sb-item"><div class="sb-item-icon">&#9881;</div>Settings</div>
+            </div>
+            <div class="app-content" style="display:flex">
+              <div style="width:70px;background:var(--bg2);border-right:1px solid var(--border2);padding:8px 6px;display:flex;flex-direction:column;gap:6px">
+                <div style="background:var(--card2);border:2px solid var(--red);border-radius:4px;padding:8px 4px;text-align:center;font-size:6px;color:var(--text)">
+                  <div style="font-weight:700;font-size:7px;margin-bottom:2px">BYCORE</div>
+                  <div>V2 Launch</div>
+                </div>
+                <div style="background:var(--card2);border:1px solid var(--border2);border-radius:4px;padding:8px 4px;text-align:center;font-size:6px;color:var(--muted2)">
+                  <div style="font-size:7px;margin-bottom:2px">Features</div>
+                  <div>&#8226; &#8226; &#8226;</div>
+                </div>
+                <div style="background:var(--card2);border:1px solid var(--border2);border-radius:4px;padding:8px 4px;text-align:center;font-size:6px;color:var(--muted2)">
+                  <div style="font-size:7px;margin-bottom:2px">Roadmap</div>
+                  <div>Q2 2026</div>
+                </div>
+              </div>
+              <div style="flex:1;display:flex;flex-direction:column">
+                <div style="padding:8px 14px;border-bottom:1px solid var(--border2);display:flex;align-items:center;gap:8px;font-size:8px">
+                  <div style="font-size:10px;font-weight:600;color:var(--text)">&#128253; Pr&auml;sentationen</div>
+                  <div style="margin-left:auto;font-size:8px;color:var(--muted2)">Folie 1 / 3</div>
+                </div>
+                <div style="flex:1;display:flex;align-items:center;justify-content:center;padding:20px">
+                  <div style="background:var(--card2);border:1px solid var(--border2);border-radius:8px;width:100%;max-width:340px;padding:30px 20px;text-align:center">
+                    <div style="font-size:18px;font-weight:800;color:var(--red);margin-bottom:6px">BYCORE</div>
+                    <div style="font-size:12px;font-weight:600;color:var(--text);margin-bottom:4px">Version 2 Launch</div>
+                    <div style="font-size:8px;color:var(--muted2)">Dein digitales Hauptquartier &mdash; neu gedacht.</div>
+                  </div>
+                </div>
               </div>
             </div>
+          </div>
+        </div>
+
+        <!-- MOCK 7: POMODORO + HABITS -->
+        <div class="feat-mockup" id="mock7">
+          <div class="app-titlebar"><div class="app-dots"><div class="dot dr"></div><div class="dot dy"></div><div class="dot dg"></div></div><div class="app-title">BYCORE &mdash; Pomodoro + Habits</div></div>
+          <div class="app-wrap" style="height:520px">
+            <div class="app-sidebar" style="width:150px">
+              <div class="sb-logo"><div class="sb-logo-box">B</div><div class="sb-logo-text">BYCORE</div></div>
+              <div class="sb-section">HOME</div>
+              <div class="sb-item"><div class="sb-item-icon">&#9635;</div>Dashboard</div>
+              <div class="sb-section" style="margin-top:6px">PRODUKTIVIT&Auml;T</div>
+              <div class="sb-item"><div class="sb-item-icon">&#128196;</div>Notizen</div>
+              <div class="sb-item"><div class="sb-item-icon">&#9989;</div>Tasks</div>
+              <div class="sb-item"><div class="sb-item-icon">&#128197;</div>Kalender</div>
+              <div class="sb-section" style="margin-top:6px">OFFICE</div>
+              <div class="sb-item"><div class="sb-item-icon">&#128221;</div>Text</div>
+              <div class="sb-item"><div class="sb-item-icon">&#128202;</div>Tabellen</div>
+              <div class="sb-item"><div class="sb-item-icon">&#128253;</div>Folien</div>
+              <div class="sb-section" style="margin-top:6px">TOOLS</div>
+              <div class="sb-item active"><div class="sb-item-icon">&#9202;</div>Pomodoro</div>
+              <div class="sb-item"><div class="sb-item-icon">&#128425;</div>Rechner</div>
+              <div class="sb-section" style="margin-top:6px">EINSTELLUNGEN</div>
+              <div class="sb-item"><div class="sb-item-icon">&#9881;</div>Settings</div>
+            </div>
             <div class="app-content">
-              <div class="settings-header"><div class="settings-title">&#9881; Settings</div></div>
-              <div class="settings-body">
-                <div class="settings-card">
-                  <div class="settings-card-title">&#128100; Profil</div>
-                  <div class="settings-label">Benutzername</div>
-                  <div class="settings-input">Max Mustermann</div>
+              <div style="padding:10px 14px;border-bottom:1px solid var(--border2);display:flex;align-items:center">
+                <div style="font-size:10px;font-weight:600;color:var(--text)">&#9202; Pomodoro Timer</div>
+              </div>
+              <div style="display:flex;gap:0;height:calc(100% - 36px)">
+                <div style="flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:20px">
+                  <div style="width:100px;height:100px;border-radius:50%;border:3px solid var(--red);display:flex;align-items:center;justify-content:center;flex-direction:column;margin-bottom:12px">
+                    <div style="font-size:22px;font-weight:700;color:var(--text);font-family:var(--mono)">25:00</div>
+                    <div style="font-size:7px;color:var(--muted2)">FOKUS</div>
+                  </div>
+                  <div style="display:flex;gap:6px">
+                    <div style="background:var(--red);color:#fff;padding:5px 14px;border-radius:6px;font-size:8px;font-weight:600;cursor:pointer">&#9654; Start</div>
+                    <div style="background:var(--card2);color:var(--text);padding:5px 14px;border-radius:6px;font-size:8px;border:1px solid var(--border2);cursor:pointer">Reset</div>
+                  </div>
+                  <div style="display:flex;gap:8px;margin-top:10px;font-size:7px;color:var(--muted2)">
+                    <div style="padding:3px 8px;background:var(--card2);border:1px solid var(--red);border-radius:4px;color:var(--red)">25 Min</div>
+                    <div style="padding:3px 8px;background:var(--card2);border:1px solid var(--border2);border-radius:4px">15 Min</div>
+                    <div style="padding:3px 8px;background:var(--card2);border:1px solid var(--border2);border-radius:4px">50 Min</div>
+                  </div>
                 </div>
-                <div class="settings-card">
-                  <div class="settings-card-title">&#127775; Erscheinungsbild</div>
-                  <div class="settings-label">Theme</div>
-                  <div class="settings-theme-btns">
-                    <div class="settings-theme-btn active">&#127761; Dark Mode</div>
-                    <div class="settings-theme-btn">&#9728; Light Mode</div>
+                <div style="width:1px;background:var(--border2)"></div>
+                <div style="flex:1;padding:14px">
+                  <div style="font-size:9px;font-weight:600;color:var(--text);margin-bottom:8px">&#127919; Habits Tracker</div>
+                  <div style="display:flex;flex-direction:column;gap:6px;font-size:8px">
+                    <div style="display:flex;align-items:center;gap:6px;background:var(--card2);padding:6px 8px;border-radius:6px;border:1px solid var(--border2)"><div style="width:14px;height:14px;border-radius:4px;background:var(--red);display:flex;align-items:center;justify-content:center;color:#fff;font-size:8px">&#10003;</div><span style="color:var(--text)">30 Min Lesen</span><span style="margin-left:auto;color:var(--muted2)">5/7</span></div>
+                    <div style="display:flex;align-items:center;gap:6px;background:var(--card2);padding:6px 8px;border-radius:6px;border:1px solid var(--border2)"><div style="width:14px;height:14px;border-radius:4px;background:var(--red);display:flex;align-items:center;justify-content:center;color:#fff;font-size:8px">&#10003;</div><span style="color:var(--text)">Sport</span><span style="margin-left:auto;color:var(--muted2)">3/7</span></div>
+                    <div style="display:flex;align-items:center;gap:6px;background:var(--card2);padding:6px 8px;border-radius:6px;border:1px solid var(--border2)"><div style="width:14px;height:14px;border-radius:4px;border:1px solid var(--border2);background:transparent"></div><span style="color:var(--text)">Meditation</span><span style="margin-left:auto;color:var(--muted2)">1/7</span></div>
+                    <div style="display:flex;align-items:center;gap:6px;background:var(--card2);padding:6px 8px;border-radius:6px;border:1px solid var(--border2)"><div style="width:14px;height:14px;border-radius:4px;border:1px solid var(--border2);background:transparent"></div><span style="color:var(--text)">Coding &uuml;ben</span><span style="margin-left:auto;color:var(--muted2)">6/7</span></div>
                   </div>
-                  <div class="settings-label" style="margin-top:8px">Akzentfarbe</div>
-                  <div class="accent-colors">
-                    <div class="accent-dot" style="background:#9b59b6"></div>
-                    <div class="accent-dot" style="background:#3498db"></div>
-                    <div class="accent-dot" style="background:#1abc9c"></div>
-                    <div class="accent-dot" style="background:#27ae60"></div>
-                    <div class="accent-dot" style="background:#f39c12"></div>
-                    <div class="accent-dot" style="background:#e67e22"></div>
-                    <div class="accent-dot selected" style="background:#c0392b;box-shadow:0 0 0 2px #fff,0 0 0 4px #c0392b"></div>
-                    <div class="accent-dot" style="background:#e91e8c"></div>
-                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- MOCK 8: RECHNER -->
+        <div class="feat-mockup" id="mock8">
+          <div class="app-titlebar"><div class="app-dots"><div class="dot dr"></div><div class="dot dy"></div><div class="dot dg"></div></div><div class="app-title">BYCORE &mdash; Rechner</div></div>
+          <div class="app-wrap" style="height:520px">
+            <div class="app-sidebar" style="width:150px">
+              <div class="sb-logo"><div class="sb-logo-box">B</div><div class="sb-logo-text">BYCORE</div></div>
+              <div class="sb-section">HOME</div>
+              <div class="sb-item"><div class="sb-item-icon">&#9635;</div>Dashboard</div>
+              <div class="sb-section" style="margin-top:6px">PRODUKTIVIT&Auml;T</div>
+              <div class="sb-item"><div class="sb-item-icon">&#128196;</div>Notizen</div>
+              <div class="sb-item"><div class="sb-item-icon">&#9989;</div>Tasks</div>
+              <div class="sb-item"><div class="sb-item-icon">&#128197;</div>Kalender</div>
+              <div class="sb-section" style="margin-top:6px">OFFICE</div>
+              <div class="sb-item"><div class="sb-item-icon">&#128221;</div>Text</div>
+              <div class="sb-item"><div class="sb-item-icon">&#128202;</div>Tabellen</div>
+              <div class="sb-item"><div class="sb-item-icon">&#128253;</div>Folien</div>
+              <div class="sb-section" style="margin-top:6px">TOOLS</div>
+              <div class="sb-item"><div class="sb-item-icon">&#9202;</div>Pomodoro</div>
+              <div class="sb-item active"><div class="sb-item-icon">&#128425;</div>Rechner</div>
+              <div class="sb-section" style="margin-top:6px">EINSTELLUNGEN</div>
+              <div class="sb-item"><div class="sb-item-icon">&#9881;</div>Settings</div>
+            </div>
+            <div class="app-content" style="display:flex;align-items:center;justify-content:center;padding:20px">
+              <div style="width:200px">
+                <div style="font-size:10px;font-weight:600;color:var(--text);margin-bottom:10px">&#128425; Rechner</div>
+                <div style="background:var(--card2);border:1px solid var(--border2);border-radius:8px;padding:12px;text-align:right;margin-bottom:8px;font-size:8px;color:var(--muted2)">128 + 256</div>
+                <div style="background:var(--bg2);border:1px solid var(--border2);border-radius:8px;padding:12px;text-align:right;margin-bottom:12px;font-size:20px;font-weight:700;color:var(--text);font-family:var(--mono)">384</div>
+                <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:4px;font-size:9px">
+                  <div style="background:var(--card2);border:1px solid var(--border2);border-radius:6px;padding:10px 0;text-align:center;color:var(--red);font-weight:600">C</div>
+                  <div style="background:var(--card2);border:1px solid var(--border2);border-radius:6px;padding:10px 0;text-align:center;color:var(--muted2)">(</div>
+                  <div style="background:var(--card2);border:1px solid var(--border2);border-radius:6px;padding:10px 0;text-align:center;color:var(--muted2)">)</div>
+                  <div style="background:var(--card2);border:1px solid var(--border2);border-radius:6px;padding:10px 0;text-align:center;color:var(--red);font-weight:600">&divide;</div>
+                  <div style="background:var(--card2);border:1px solid var(--border2);border-radius:6px;padding:10px 0;text-align:center;color:var(--text)">7</div>
+                  <div style="background:var(--card2);border:1px solid var(--border2);border-radius:6px;padding:10px 0;text-align:center;color:var(--text)">8</div>
+                  <div style="background:var(--card2);border:1px solid var(--border2);border-radius:6px;padding:10px 0;text-align:center;color:var(--text)">9</div>
+                  <div style="background:var(--card2);border:1px solid var(--border2);border-radius:6px;padding:10px 0;text-align:center;color:var(--red);font-weight:600">&times;</div>
+                  <div style="background:var(--card2);border:1px solid var(--border2);border-radius:6px;padding:10px 0;text-align:center;color:var(--text)">4</div>
+                  <div style="background:var(--card2);border:1px solid var(--border2);border-radius:6px;padding:10px 0;text-align:center;color:var(--text)">5</div>
+                  <div style="background:var(--card2);border:1px solid var(--border2);border-radius:6px;padding:10px 0;text-align:center;color:var(--text)">6</div>
+                  <div style="background:var(--card2);border:1px solid var(--border2);border-radius:6px;padding:10px 0;text-align:center;color:var(--red);font-weight:600">&minus;</div>
+                  <div style="background:var(--card2);border:1px solid var(--border2);border-radius:6px;padding:10px 0;text-align:center;color:var(--text)">1</div>
+                  <div style="background:var(--card2);border:1px solid var(--border2);border-radius:6px;padding:10px 0;text-align:center;color:var(--text)">2</div>
+                  <div style="background:var(--card2);border:1px solid var(--border2);border-radius:6px;padding:10px 0;text-align:center;color:var(--text)">3</div>
+                  <div style="background:var(--card2);border:1px solid var(--border2);border-radius:6px;padding:10px 0;text-align:center;color:var(--red);font-weight:600">+</div>
+                  <div style="background:var(--card2);border:1px solid var(--border2);border-radius:6px;padding:10px 0;text-align:center;color:var(--text)">0</div>
+                  <div style="background:var(--card2);border:1px solid var(--border2);border-radius:6px;padding:10px 0;text-align:center;color:var(--text)">.</div>
+                  <div style="background:var(--red);border-radius:6px;padding:10px 0;text-align:center;color:#fff;font-weight:600;grid-column:span 2">=</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- MOCK 9: SETTINGS -->
+        <div class="feat-mockup" id="mock9">
+          <div class="app-titlebar"><div class="app-dots"><div class="dot dr"></div><div class="dot dy"></div><div class="dot dg"></div></div><div class="app-title">BYCORE &mdash; Settings</div></div>
+          <div class="app-wrap" style="height:520px">
+            <div class="app-sidebar" style="width:150px">
+              <div class="sb-logo"><div class="sb-logo-box">B</div><div class="sb-logo-text">BYCORE</div></div>
+              <div class="sb-section">HOME</div>
+              <div class="sb-item"><div class="sb-item-icon">&#9635;</div>Dashboard</div>
+              <div class="sb-section" style="margin-top:6px">PRODUKTIVIT&Auml;T</div>
+              <div class="sb-item"><div class="sb-item-icon">&#128196;</div>Notizen</div>
+              <div class="sb-item"><div class="sb-item-icon">&#9989;</div>Tasks</div>
+              <div class="sb-item"><div class="sb-item-icon">&#128197;</div>Kalender</div>
+              <div class="sb-section" style="margin-top:6px">OFFICE</div>
+              <div class="sb-item"><div class="sb-item-icon">&#128221;</div>Text</div>
+              <div class="sb-item"><div class="sb-item-icon">&#128202;</div>Tabellen</div>
+              <div class="sb-item"><div class="sb-item-icon">&#128253;</div>Folien</div>
+              <div class="sb-section" style="margin-top:6px">TOOLS</div>
+              <div class="sb-item"><div class="sb-item-icon">&#9202;</div>Pomodoro</div>
+              <div class="sb-item"><div class="sb-item-icon">&#128425;</div>Rechner</div>
+              <div class="sb-section" style="margin-top:6px">EINSTELLUNGEN</div>
+              <div class="sb-item active"><div class="sb-item-icon">&#9881;</div>Settings</div>
+            </div>
+            <div class="app-content">
+              <div style="padding:10px 14px;border-bottom:1px solid var(--border2)">
+                <div style="font-size:10px;font-weight:600;color:var(--text)">&#9881; Einstellungen</div>
+              </div>
+              <div style="padding:14px;display:flex;flex-direction:column;gap:10px;font-size:8px">
+                <div style="font-size:9px;font-weight:600;color:var(--red);margin-bottom:2px">Erscheinungsbild</div>
+                <div style="display:flex;align-items:center;justify-content:space-between;background:var(--card2);padding:8px 10px;border-radius:6px;border:1px solid var(--border2)">
+                  <div><div style="color:var(--text);font-weight:500">Akzentfarbe</div><div style="color:var(--muted2);font-size:7px;margin-top:2px">Passe die Hauptfarbe an</div></div>
+                  <div style="display:flex;gap:4px"><div style="width:16px;height:16px;border-radius:50%;background:#8B0000;border:2px solid var(--text)"></div><div style="width:16px;height:16px;border-radius:50%;background:#2563eb"></div><div style="width:16px;height:16px;border-radius:50%;background:#16a34a"></div><div style="width:16px;height:16px;border-radius:50%;background:#9333ea"></div></div>
+                </div>
+                <div style="display:flex;align-items:center;justify-content:space-between;background:var(--card2);padding:8px 10px;border-radius:6px;border:1px solid var(--border2)">
+                  <div><div style="color:var(--text);font-weight:500">Dark Mode</div><div style="color:var(--muted2);font-size:7px;margin-top:2px">Dunkles Erscheinungsbild</div></div>
+                  <div style="width:28px;height:14px;background:var(--red);border-radius:7px;position:relative"><div style="width:10px;height:10px;background:#fff;border-radius:50%;position:absolute;top:2px;right:2px"></div></div>
+                </div>
+                <div style="font-size:9px;font-weight:600;color:var(--red);margin-top:6px;margin-bottom:2px">Synchronisation</div>
+                <div style="display:flex;align-items:center;justify-content:space-between;background:var(--card2);padding:8px 10px;border-radius:6px;border:1px solid var(--border2)">
+                  <div><div style="color:var(--text);font-weight:500">Cloud Sync</div><div style="color:var(--muted2);font-size:7px;margin-top:2px">Daten automatisch synchronisieren</div></div>
+                  <div style="width:28px;height:14px;background:var(--red);border-radius:7px;position:relative"><div style="width:10px;height:10px;background:#fff;border-radius:50%;position:absolute;top:2px;right:2px"></div></div>
+                </div>
+                <div style="display:flex;align-items:center;justify-content:space-between;background:var(--card2);padding:8px 10px;border-radius:6px;border:1px solid var(--border2)">
+                  <div><div style="color:var(--text);font-weight:500">Auto-Backup</div><div style="color:var(--muted2);font-size:7px;margin-top:2px">T&auml;glich um 02:00 Uhr</div></div>
+                  <div style="width:28px;height:14px;background:var(--border2);border-radius:7px;position:relative"><div style="width:10px;height:10px;background:var(--muted2);border-radius:50%;position:absolute;top:2px;left:2px"></div></div>
                 </div>
               </div>
             </div>
@@ -818,8 +1090,8 @@ body::after{content:'';position:fixed;inset:0;background-image:url("data:image/s
 
 <section id="v2">
   <div class="sec-label" style="text-align:center">Coming Soon</div>
-  <h2 class="v2-title">Version 2<br><em style="color:var(--muted)">wird alles &auml;ndern.</em></h2>
-  <p class="v2-sub">Die zweite Version ist in Planung und wird BYCORE auf ein neues Level heben.</p>
+  <h2 class="v2-title">Version 3<br><em style="color:var(--muted)">wird alles &auml;ndern.</em></h2>
+  <p class="v2-sub">Die dritte Version ist in Planung und wird BYCORE auf ein neues Level heben.</p>
   <div class="v2-cards">
     <div class="v2-card v2c"><span>&#129302;</span>AI Integration<span class="v2-badge">BALD</span></div>
     <div class="v2-card v2c"><span>&#129513;</span>Plugin-System<span class="v2-badge">BALD</span></div>
@@ -846,7 +1118,7 @@ body::after{content:'';position:fixed;inset:0;background-image:url("data:image/s
         <div class="ptog-knob" id="togKnob"></div>
       </div>
       <span class="ptog-label" id="togYearLabel">J&auml;hrlich</span>
-      <div class="ptog-save" id="togSave">spare 37%</div>
+      <div class="ptog-save" id="togSave">spart 12&euro;</div>
     </div>
 
     <!-- Plan Card -->
@@ -857,22 +1129,24 @@ body::after{content:'';position:fixed;inset:0;background-image:url("data:image/s
       </div>
       <div class="pricing-price-wrap">
         <div class="pricing-price" id="pricingPrice">
-          <span class="price-amount" id="priceAmount">1,99</span>
+          <span class="price-amount" id="priceAmount">5,00</span>
           <div class="price-meta">
             <span class="price-currency">&euro;</span>
             <span class="price-period" id="pricePeriod">/ Monat</span>
           </div>
         </div>
-        <div class="pricing-yearly-note" id="priceNote" style="display:none">15&euro; einmalig pro Jahr &mdash; <strong>spart 8,88&euro;</strong></div>
+        <div class="pricing-yearly-note" id="priceNote" style="display:none">48&euro; einmalig pro Jahr &mdash; <strong>spart 12&euro;</strong></div>
       </div>
       <ul class="pricing-features">
         <li><span class="pf-check">&#10003;</span>Dashboard mit Echtzeit-Wetter</li>
         <li><span class="pf-check">&#10003;</span>Notizen mit Markdown-Editor</li>
         <li><span class="pf-check">&#10003;</span>Task Manager (Kanban &amp; Liste)</li>
         <li><span class="pf-check">&#10003;</span>Kalender &amp; Terminverwaltung</li>
-        <li><span class="pf-check">&#10003;</span>File Manager mit Favoriten</li>
+        <li><span class="pf-check">&#10003;</span>Office-Paket (Text, Tabellen, Folien)</li>
+        <li><span class="pf-check">&#10003;</span>Pomodoro Timer &amp; Habits Tracker</li>
+        <li><span class="pf-check">&#10003;</span>Cloud Sync via Supabase</li>
+        <li><span class="pf-check">&#10003;</span>16 Akzentfarben + Dark/Light Mode</li>
         <li><span class="pf-check">&#10003;</span>Alle zuk&uuml;nftigen Updates</li>
-        <li><span class="pf-check">&#10003;</span>Keine Cloud. Keine Datensammlung.</li>
       </ul>
       <button class="pricing-buy-btn" onclick="openCheckout()">
         Jetzt kaufen &rarr;
@@ -887,7 +1161,7 @@ body::after{content:'';position:fixed;inset:0;background-image:url("data:image/s
 <div class="checkout-modal" id="checkoutModal">
   <div class="checkout-header">
     <div class="checkout-title">BYCORE Pro</div>
-    <div class="checkout-price" id="checkoutPrice">1,99&euro; / Monat</div>
+    <div class="checkout-price" id="checkoutPrice">5,00&euro; / Monat</div>
     <button class="checkout-close" onclick="closeCheckout()">&#10005;</button>
   </div>
   <div class="checkout-body">
@@ -962,14 +1236,14 @@ body::after{content:'';position:fixed;inset:0;background-image:url("data:image/s
 <section id="waitlist">
   <div class="wl-glow"></div>
   <div class="wl-box">
-    <div class="sec-label" style="text-align:center">V2 Waitlist</div>
+    <div class="sec-label" style="text-align:center">V3 Waitlist</div>
     <h2 class="wl-title">Sei der<br><em>Erste.</em></h2>
-    <p class="wl-sub">Trag deine E-Mail ein und erfahre als Erster, wenn Version 2 von BYCORE bereit ist.</p>
+    <p class="wl-sub">Trag deine E-Mail ein und erfahre als Erster, wenn Version 3 von BYCORE bereit ist.</p>
     <div class="wl-form" id="wlForm">
       <input class="wl-input" type="email" placeholder="deine@email.de" id="wlEmail"/>
       <button class="wl-btn" id="wlBtn">Jetzt eintragen &rarr;</button>
     </div>
-    <div class="wl-success" id="wlSuccess">&#10003; Du bist dabei &mdash; wir melden uns wenn V2 startet!</div>
+    <div class="wl-success" id="wlSuccess">&#10003; Du bist dabei &mdash; wir melden uns wenn V3 startet!</div>
     <p class="wl-note">Kein Spam. Keine Weitergabe. Nur eine E-Mail.</p>
   </div>
 </section>
@@ -980,9 +1254,9 @@ body::after{content:'';position:fixed;inset:0;background-image:url("data:image/s
     <span class="foot-logo-text">BYCORE</span>
   </div>
   <div class="foot-links">
-    <a href="#pricing">Download</a><a href="#features-pin">Features</a><a href="#waitlist">V2 Waitlist</a>
+    <a href="#pricing">Download</a><a href="#features-pin">Features</a><a href="#waitlist">V3 Waitlist</a>
   </div>
-  <div class="foot-copy">&copy; 2026 BYCORE &middot; Windows Desktop App</div>
+  <div class="foot-copy">&copy; 2026 BYCORE V2 &middot; Windows Desktop App</div>
 </footer>
 
 <script>
@@ -1032,7 +1306,8 @@ setTimeout(()=>{plLogo.style.transition='opacity .7s ease,transform .9s cubic-be
 setTimeout(()=>{plText.style.transition='opacity .5s';plText.style.opacity='1';plFill.style.width='100%'},350);
 setTimeout(()=>{pl.style.transition='opacity .8s';pl.style.opacity='0';setTimeout(()=>{pl.style.display='none';startHero()},800)},1900);
 function startHero(){
-  gsap.to('#heroEyebrow',{opacity:1,y:0,duration:.8,ease:'power2.out'});
+  gsap.to('.hero-badge',{opacity:1,y:0,duration:.6,ease:'power2.out'});
+  gsap.to('#heroEyebrow',{opacity:1,y:0,duration:.8,delay:.1,ease:'power2.out'});
   gsap.to('.word',{opacity:1,y:0,duration:.85,stagger:.1,delay:.15,ease:'power3.out'});
   gsap.to('#heroSub',{opacity:1,duration:.8,delay:.75,ease:'power2.out'});
   gsap.to('#heroBtns',{opacity:1,duration:.8,delay:1,ease:'power2.out'});
@@ -1052,19 +1327,23 @@ ScrollTrigger.create({
   }
 });
 const feats=[
-  {title:'Dashboard',desc:'Dein täglicher Überblick. Wetter, Termine, Tasks und Quick Actions — alles auf einen Blick.',tag:'HOME BASE',c:'01 / 06'},
-  {title:'Notizen',desc:'Markdown-Editor mit Live-Preview, Volltextsuche und Auto-Save. Deine Gedanken, immer griffbereit.',tag:'MARKDOWN',c:'02 / 06'},
-  {title:'Task Manager',desc:'Kanban-Board mit Prioritäten, Fälligkeitsdaten und Filtern. Dein persönlicher Aufgaben-Flow.',tag:'PRODUKTIVITÄT',c:'03 / 06'},
-  {title:'Kalender',desc:'Termine anlegen, verwalten und nie verpassen. Vollständig offline — deine Daten bleiben bei dir.',tag:'TERMINE',c:'04 / 06'},
-  {title:'File Manager',desc:'Pinne deine wichtigsten Ordner als Favoriten und greife mit einem Klick direkt darauf zu.',tag:'SCHNELLZUGRIFF',c:'05 / 06'},
-  {title:'Einstellungen',desc:'Dark Mode, Custom Themes, Akzentfarben und mehr. BYCORE passt sich dir an.',tag:'ANPASSBAR',c:'06 / 06'},
+  {title:'Dashboard',desc:'Dein täglicher Überblick. Wetter, Termine, Tasks und Quick Actions — alles auf einen Blick.',tag:'HOME',c:'01 / 10'},
+  {title:'Notizen',desc:'Markdown-Editor mit Live-Preview, Volltextsuche und Auto-Save. Deine Gedanken, immer griffbereit.',tag:'PRODUKTIVITÄT',c:'02 / 10'},
+  {title:'Task Manager',desc:'Kanban-Board mit Prioritäten, Fälligkeitsdaten und Filtern. Dein persönlicher Aufgaben-Flow.',tag:'PRODUKTIVITÄT',c:'03 / 10'},
+  {title:'Kalender',desc:'Termine anlegen, verwalten und nie verpassen. Vollständig offline — deine Daten bleiben bei dir.',tag:'PRODUKTIVITÄT',c:'04 / 10'},
+  {title:'Textverarbeitung',desc:'Eigener Texteditor mit Formatierungs-Toolbar — Dokumente schreiben, direkt in BYCORE.',tag:'OFFICE',c:'05 / 10'},
+  {title:'Tabellen',desc:'Spreadsheet mit Formel-Unterstützung wie =SUM — Daten organisieren und berechnen.',tag:'OFFICE',c:'06 / 10'},
+  {title:'Präsentationen',desc:'Eigener Slide-Editor mit Folien-Vorschau — Präsentationen erstellen ohne Extra-App.',tag:'OFFICE',c:'07 / 10'},
+  {title:'Pomodoro + Habits',desc:'25-Minuten-Fokus-Sessions mit Pause und Skip plus tägliche Gewohnheiten tracken.',tag:'TOOLS',c:'08 / 10'},
+  {title:'Rechner',desc:'Wissenschaftlicher Rechner mit Verlauf — schnelle Berechnungen ohne die App zu wechseln.',tag:'TOOLS',c:'09 / 10'},
+  {title:'Settings',desc:'16 Akzentfarben, Dark/Light Mode, Cloud Sync via Supabase und mehr. BYCORE passt sich dir an.',tag:'EINSTELLUNGEN',c:'10 / 10'},
 ];
 let cf=0;
 function showFeat(i){
   if(i===cf)return;
-  document.getElementById('mock'+cf).classList.remove('show');
+  var prev=document.getElementById('mock'+cf);if(prev)prev.classList.remove('show');
   cf=i;
-  document.getElementById('mock'+i).classList.add('show');
+  var next=document.getElementById('mock'+i);if(next)next.classList.add('show');
   document.getElementById('featTitle').textContent=feats[i].title;
   document.getElementById('featDesc').textContent=feats[i].desc;
   document.getElementById('featTag').textContent=feats[i].tag;
@@ -1073,7 +1352,7 @@ function showFeat(i){
 }
 ScrollTrigger.create({
   trigger:'#features-pin',start:'top top',end:'bottom bottom',
-  onUpdate(self){showFeat(Math.min(Math.floor(self.progress*6),5))}
+  onUpdate(self){showFeat(Math.min(Math.floor(self.progress*10),9))}
 });
 document.querySelectorAll('.feat-dot').forEach((d,i)=>d.addEventListener('click',()=>showFeat(i)));
 gsap.utils.toArray('.wc').forEach((c,i)=>{
@@ -1081,6 +1360,9 @@ gsap.utils.toArray('.wc').forEach((c,i)=>{
 });
 gsap.utils.toArray('.v2c').forEach((c,i)=>{
   gsap.from(c,{opacity:0,y:28,duration:.7,delay:i*.09,ease:'power2.out',scrollTrigger:{trigger:'#v2',start:'top 75%'}});
+});
+gsap.utils.toArray('.preview-item').forEach((c,i)=>{
+  gsap.from(c,{opacity:0,y:40,duration:.8,delay:i*.12,ease:'power3.out',scrollTrigger:{trigger:'#app-preview',start:'top 75%'}});
 });
 gsap.from('.wl-box',{opacity:0,y:44,duration:1,ease:'power3.out',scrollTrigger:{trigger:'#waitlist',start:'top 78%'}});
 document.getElementById('wlBtn').addEventListener('click',()=>{
@@ -1099,10 +1381,10 @@ function togglePricing(){
   document.getElementById('togSave').classList.toggle('show', isYearly);
   document.getElementById('togMonthLabel').style.color = isYearly ? 'var(--muted)' : 'var(--text)';
   document.getElementById('togYearLabel').style.color = isYearly ? 'var(--text)' : 'var(--muted)';
-  document.getElementById('priceAmount').textContent = isYearly ? '15' : '1,99';
+  document.getElementById('priceAmount').textContent = isYearly ? '48' : '5,00';
   document.getElementById('pricePeriod').textContent = isYearly ? '/ Jahr' : '/ Monat';
   document.getElementById('priceNote').style.display = isYearly ? 'block' : 'none';
-  document.getElementById('checkoutPrice').textContent = isYearly ? '15€ / Jahr' : '1,99€ / Monat';
+  document.getElementById('checkoutPrice').textContent = isYearly ? '48€ / Jahr' : '5,00€ / Monat';
 }
 
 // CHECKOUT
