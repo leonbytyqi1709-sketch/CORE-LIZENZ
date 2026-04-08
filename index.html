@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8"/>
 <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-<title>BYCORE V2 &#8212; Dein digitales Hauptquartier</title>
+<title>BYCORE V3 &#8212; Dein digitales Hauptquartier</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300;1,400&family=Outfit:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
 <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
@@ -411,19 +411,19 @@ body::after{content:'';position:fixed;inset:0;background-image:url("data:image/s
   <div class="nav-links">
     <a href="#features-pin">Features</a>
     <a href="#why">Warum BYCORE</a>
-    <a href="#waitlist">V3 Waitlist</a>
+    <a href="#waitlist">V4 Waitlist</a>
     <a href="#pricing" class="nav-dl">Jetzt kaufen</a>
   </div>
 </nav>
 
 <section id="hero">
-  <div style="display:inline-block;background:var(--red);color:var(--text);font-family:var(--mono);font-size:11px;font-weight:500;letter-spacing:.12em;padding:6px 16px;border-radius:20px;margin-bottom:20px;text-transform:uppercase;opacity:0;transform:translateY(16px)" class="hero-badge">V2 &mdash; Jetzt verf&uuml;gbar</div>
+  <div style="display:inline-block;background:var(--red);color:var(--text);font-family:var(--mono);font-size:11px;font-weight:500;letter-spacing:.12em;padding:6px 16px;border-radius:20px;margin-bottom:20px;text-transform:uppercase;opacity:0;transform:translateY(16px)" class="hero-badge">V3 &mdash; Jetzt verf&uuml;gbar</div>
   <div class="hero-eyebrow" id="heroEyebrow">Version 2.0 &mdash; Windows Desktop App</div>
   <h1 class="hero-h1">
     <span class="word">Dein</span> <span class="word">digitales</span> <span class="word red">Hauptquartier.</span><br>
     <span class="word">Neu</span> <span class="word red">gedacht.</span>
   </h1>
-  <p class="hero-sub" id="heroSub">BYCORE V2 bringt ein vollst&auml;ndiges Office-Paket, Cloud-Sync, Pomodoro-Timer mit Habits und noch mehr &mdash; alles in einer App.</p>
+  <p class="hero-sub" id="heroSub">BYCORE V3 bringt ein komplett &uuml;berarbeitetes Design, verbessertes Dashboard, optimierte Office-Suite und noch mehr &mdash; alles in einer App.</p>
   <div class="hero-btns" id="heroBtns">
     <a href="#pricing" class="btn-main"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>Jetzt kaufen</a>
     <a href="#features-pin" class="btn-ghost">Features entdecken <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
@@ -545,30 +545,53 @@ body::after{content:'';position:fixed;inset:0;background-image:url("data:image/s
               <div class="sb-section" style="margin-top:6px">EINSTELLUNGEN</div>
               <div class="sb-item"><div class="sb-item-icon">&#9881;</div>Settings</div>
             </div>
-            <div class="app-content">
-              <div class="dash-header" style="padding:12px 14px">
-                <div class="dash-greeting"><div class="dash-guten">Guten Tag,</div><div class="dash-user" style="font-size:13px">Max &#128075;</div><div class="dash-date">Do, 5. M&auml;rz 2026</div></div>
-                <div class="dash-clock" style="font-size:18px">13:50:26</div>
-                <div class="dash-productivity"><div class="dash-ring" style="width:34px;height:34px;font-size:8px">59%</div><div class="dash-prod-label">Produktivit&auml;t</div></div>
+            <div class="app-content" style="overflow:hidden">
+              <div class="dash-header" style="padding:10px 14px;background:linear-gradient(135deg,var(--red),#a02020);border-radius:8px;margin:8px 10px">
+                <div class="dash-greeting"><div class="dash-guten" style="font-size:7px;opacity:.7">Guten Tag,</div><div class="dash-user" style="font-size:14px;font-weight:700">ADMIN &#128075;</div><div class="dash-date" style="font-size:7px;opacity:.7">Montag, 16. M&auml;rz 2026</div></div>
+                <div class="dash-clock" style="font-size:22px;font-weight:700;font-family:var(--mono)">13:47:51</div>
+                <div class="dash-productivity"><div class="dash-ring" style="width:34px;height:34px;font-size:8px">8%</div><div class="dash-prod-label">Produktivit&auml;t</div></div>
               </div>
-              <div class="dash-body" style="padding:8px 10px;gap:6px">
-                <div class="dash-card" style="padding:8px">
-                  <div class="dash-card-title" style="font-size:8px"><span>&#9989;</span>Tasks</div>
-                  <div class="task-priority" style="font-size:8px"><div class="task-priority-row"><div class="task-dot-red"></div>Wichtig</div><div class="task-count">3</div></div>
-                  <div class="task-priority" style="font-size:8px"><div class="task-priority-row"><div class="task-dot-yellow"></div>Normal</div><div class="task-count">1</div></div>
-                  <div class="dash-progress"><div class="dash-progress-fill" style="width:40%"></div></div>
+              <div style="padding:6px 10px;display:flex;gap:4px;font-size:7px;flex-wrap:wrap">
+                <div style="background:var(--red);color:#fff;padding:3px 8px;border-radius:4px">&#128196; Office Suite</div>
+                <div style="background:var(--card2);color:var(--text);padding:3px 8px;border-radius:4px;border:1px solid var(--border2)">&#128197; Kalender</div>
+                <div style="background:var(--card2);color:var(--text);padding:3px 8px;border-radius:4px;border:1px solid var(--border2)">&#9202; Pomodoro</div>
+                <div style="background:var(--card2);color:var(--text);padding:3px 8px;border-radius:4px;border:1px solid var(--border2)">&#128425; Rechner</div>
+                <div style="background:var(--card2);color:var(--text);padding:3px 8px;border-radius:4px;border:1px solid var(--border2)">&#128202; Tabellen</div>
+              </div>
+              <div style="display:grid;grid-template-columns:1fr 1fr 1fr;gap:6px;padding:4px 10px;font-size:7px">
+                <div style="background:var(--card2);border:1px solid var(--border2);border-radius:6px;padding:6px 8px">
+                  <div style="font-weight:600;color:var(--text);margin-bottom:4px">&#9989; Tasks <span style="background:var(--red);color:#fff;padding:1px 4px;border-radius:3px;font-size:6px;margin-left:2px">ALL</span></div>
+                  <div style="color:var(--text);font-size:7px"><div style="display:flex;justify-content:space-between;padding:2px 0"><span>Wichtig</span><span style="color:var(--red)">&#128308;</span></div><div style="display:flex;justify-content:space-between;padding:2px 0"><span>Normal</span><span style="color:var(--red)">&#128308;</span></div><div style="display:flex;justify-content:space-between;padding:2px 0"><span>Optional</span><span style="color:var(--red)">&#128308;</span></div></div>
                 </div>
-                <div class="dash-card" style="padding:8px">
-                  <div class="dash-card-title" style="font-size:8px"><span>&#128197;</span>N&auml;chste Termine</div>
-                  <div class="appointment-item" style="padding:4px 6px"><div class="apt-time">14:30</div><div class="apt-name" style="font-size:7.5px">Team Standup</div><div class="apt-badge">Bald</div></div>
+                <div style="background:var(--card2);border:1px solid var(--border2);border-radius:6px;padding:6px 8px">
+                  <div style="font-weight:600;color:var(--text);margin-bottom:4px">&#128197; N&auml;chste Termine</div>
+                  <div style="color:var(--muted2);font-size:7px;font-style:italic">Keine anstehenden Termine</div>
                 </div>
-                <div class="dash-card" style="padding:8px">
-                  <div class="dash-card-title" style="font-size:8px"><span>&#9889;</span>Quick Actions</div>
-                  <div class="quick-btn" style="font-size:8px;padding:4px 6px;margin-top:3px"><span>&#128196;</span>Neue Notiz</div>
-                  <div class="quick-btn" style="font-size:8px;padding:4px 6px;margin-top:4px"><span>&#9989;</span>Neuer Task</div>
+                <div style="background:var(--card2);border:1px solid var(--border2);border-radius:6px;padding:6px 8px">
+                  <div style="font-weight:600;color:var(--text);margin-bottom:4px">&#9889; Quick Actions</div>
+                  <div style="background:var(--red);color:#fff;padding:3px 6px;border-radius:4px;font-size:7px;text-align:center;margin-bottom:3px">Neuer Termin</div>
+                  <div style="background:var(--card2);border:1px solid var(--border2);color:var(--text);padding:3px 6px;border-radius:4px;font-size:7px;text-align:center;margin-bottom:3px">Neue Notiz</div>
+                  <div style="background:var(--card2);border:1px solid var(--border2);color:var(--text);padding:3px 6px;border-radius:4px;font-size:7px;text-align:center">Neuer Task</div>
                 </div>
-                <div class="motivation-card" style="padding:8px 10px">
-                  <div class="motivation-quote" style="font-size:8.5px">&bdquo;Talk is cheap. Show me the code.&ldquo;</div>
+              </div>
+              <div style="display:grid;grid-template-columns:1fr 1fr;gap:6px;padding:4px 10px;font-size:7px">
+                <div style="background:var(--card2);border:1px solid var(--border2);border-radius:6px;padding:6px 8px">
+                  <div style="font-weight:600;color:var(--text);margin-bottom:4px">&#128196; Letzte Dateien <span style="color:var(--muted2);font-weight:400;float:right">zeigt 3 Ergebnisse</span></div>
+                  <div style="font-size:7px;color:var(--text)"><div style="padding:2px 0;border-bottom:1px solid var(--border)">Kostenlose API&rsquo;s f&uuml;r n&auml;chste Projekt</div><div style="padding:2px 0;border-bottom:1px solid var(--border)">N&auml;chste Meilensteine als Developer</div><div style="padding:2px 0">Projekte mit VM und Netzwerkthema</div></div>
+                </div>
+                <div style="background:var(--card2);border:1px solid var(--border2);border-radius:6px;padding:6px 8px">
+                  <div style="font-weight:600;color:var(--text);margin-bottom:4px">&#128197; M&auml;rz 2026</div>
+                  <div style="display:grid;grid-template-columns:repeat(7,1fr);gap:1px;font-size:6px;text-align:center;color:var(--muted2)"><div>Mo</div><div>Di</div><div>Mi</div><div>Do</div><div>Fr</div><div>Sa</div><div>So</div><div></div><div></div><div></div><div></div><div></div><div></div><div>1</div><div>2</div><div>3</div><div>4</div><div>5</div><div>6</div><div>7</div><div>8</div><div>9</div><div>10</div><div>11</div><div>12</div><div>13</div><div>14</div><div>15</div><div style="color:var(--red);font-weight:700">16</div><div>17</div><div>18</div><div>19</div><div>20</div><div>21</div><div>22</div><div>23</div><div>24</div><div>25</div><div>26</div><div>27</div><div>28</div><div>29</div><div>30</div><div>31</div></div>
+                </div>
+              </div>
+              <div style="display:grid;grid-template-columns:1fr 1fr;gap:6px;padding:4px 10px;font-size:7px">
+                <div style="background:var(--card2);border:1px solid var(--border2);border-radius:6px;padding:6px 8px">
+                  <div style="font-weight:600;color:var(--text);margin-bottom:4px">&#9202; Pomodoro</div>
+                  <div style="display:flex;align-items:center;gap:6px"><div style="width:24px;height:24px;border-radius:50%;border:2px solid var(--red);display:flex;align-items:center;justify-content:center;font-size:7px;font-weight:700;color:var(--text);font-family:var(--mono)">25</div><div style="color:var(--muted2);font-size:7px">Minuten Fokus</div></div>
+                </div>
+                <div style="background:var(--card2);border:1px solid var(--border2);border-radius:6px;padding:6px 8px">
+                  <div style="font-weight:600;color:var(--text);margin-bottom:4px">&#128221; T&auml;gliche Notizen</div>
+                  <div style="font-size:7px;color:var(--text)"><div style="padding:2px 0;border-bottom:1px solid var(--border)">Gro&szlig;e Probleme bei BYCORE SERVER Shop</div><div style="padding:2px 0">N&auml;chste Meilensteine als Developer</div></div>
                 </div>
               </div>
             </div>
@@ -600,39 +623,40 @@ body::after{content:'';position:fixed;inset:0;background-image:url("data:image/s
             <div class="app-content">
               <div class="notes-wrap">
                 <div class="notes-list">
-                  <div class="notes-header"><div class="notes-title">&#128196; Notizen</div><div class="notes-new-btn">+ Neu</div></div>
-                  <div class="notes-search" style="color:var(--muted2)">Suchen...</div>
-                  <div class="note-card">
-                    <div class="note-card-title">Projektideen Q2</div>
-                    <div class="note-card-preview">Feature Roadmap f&uuml;r das n&auml;chste...</div>
-                    <div class="note-card-date">05. M&auml;rz, 10:30</div>
+                  <div class="notes-header"><div class="notes-title">&#128196; Notizen</div></div>
+                  <div style="display:flex;gap:4px;padding:0 8px 6px;font-size:7px"><div style="background:var(--red);color:#fff;padding:3px 10px;border-radius:12px">Bearbeitet</div><div style="background:var(--card2);color:var(--muted);padding:3px 10px;border-radius:12px;border:1px solid var(--border2)">Favoriten</div></div>
+                  <div class="note-card" style="border-left:3px solid var(--red)">
+                    <div class="note-card-title">Kostenlose API&rsquo;s f&uuml;r n&auml;chste Proje...</div>
+                    <div class="note-card-preview" style="font-size:7px;color:var(--muted2)">API-Sammlung f&uuml;r kommende Projekte</div>
+                    <div class="note-card-date">vor 2 Tagen</div>
                   </div>
-                  <div class="note-card" style="background:#1a0e0e;border-color:var(--border2)">
-                    <div class="note-card-title" style="font-size:9px">Meeting Notizen</div>
-                    <div class="note-card-date">04. M&auml;rz, 14:12</div>
+                  <div class="note-card" style="border-left:3px solid #e6a817">
+                    <div class="note-card-title" style="font-size:9px">N&auml;chste Meilensteine als Developer</div>
+                    <div class="note-card-date">vor 3 Tagen</div>
+                  </div>
+                  <div class="note-card" style="border-left:3px solid #e6a817">
+                    <div class="note-card-title" style="font-size:9px">Projekte mit VM und Netzwerkthema</div>
+                    <div class="note-card-date">vor 5 Tagen</div>
+                  </div>
+                  <div class="note-card" style="border-left:3px solid var(--red)">
+                    <div class="note-card-title" style="font-size:9px">Gro&szlig;e Probleme bei BYCORE SERVER...</div>
+                    <div class="note-card-date">vor 1 Woche</div>
                   </div>
                 </div>
                 <div class="notes-editor">
-                  <div class="notes-editor-title">Projektideen Q2</div>
-                  <div class="notes-editor-body">
-                    # Roadmap Features<br><br>
-                    - **Dashboard** Widgets anpassbar<br>
-                    - AI-Integration f&uuml;r Task-Vorschl&auml;ge<br>
-                    - Custom Themes &amp; Farbpaletten<br>
-                    - Plugin-System f&uuml;r Erweiterungen<br><br>
-                    ## Technisch<br>
-                    Tauri v2 &middot; Rust Backend
+                  <div style="text-align:center;padding:60px 20px;color:var(--muted2)">
+                    <div style="font-size:24px;margin-bottom:8px">&#128196;</div>
+                    <div style="font-size:9px">W&auml;hle eine Notiz oder erstelle eine neue.</div>
                   </div>
-                  <div class="notes-saved">&#10003; Gespeichert</div>
                 </div>
               </div>
             </div>
           </div>
         </div>
 
-        <!-- MOCK 3: TASKS -->
+        <!-- MOCK 2: TASKS -->
         <div class="feat-mockup" id="mock2">
-          <div class="app-titlebar"><div class="app-dots"><div class="dot dr"></div><div class="dot dy"></div><div class="dot dg"></div></div><div class="app-title">BYCORE &mdash; Task Manager</div></div>
+          <div class="app-titlebar"><div class="app-dots"><div class="dot dr"></div><div class="dot dy"></div><div class="dot dg"></div></div><div class="app-title">BYCORE &mdash; Tasks</div></div>
           <div class="app-wrap" style="height:520px">
             <div class="app-sidebar" style="width:150px">
               <div class="sb-logo"><div class="sb-logo-box">B</div><div class="sb-logo-text">BYCORE</div></div>
@@ -654,44 +678,29 @@ body::after{content:'';position:fixed;inset:0;background-image:url("data:image/s
             </div>
             <div class="app-content">
               <div class="tasks-header">
-                <div class="tasks-title">&#9989; Task Manager</div>
+                <div class="tasks-title">&#9989; Tasks</div>
                 <div class="tasks-filters">
-                  <div class="tasks-filter active">Alle</div>
-                  <div class="tasks-filter">&#128308; Wichtig</div>
-                  <div class="tasks-filter">&#128992; Normal</div>
+                  <div style="background:var(--red);color:#fff;padding:4px 12px;border-radius:14px;font-size:8px">&#128308; Wichtig</div>
+                  <div style="background:var(--card2);border:1px solid var(--border2);color:var(--text);padding:4px 12px;border-radius:14px;font-size:8px">&#128992; Normal</div>
+                  <div style="background:var(--card2);border:1px solid var(--border2);color:var(--text);padding:4px 12px;border-radius:14px;font-size:8px">&#9989; Abgeschlossen</div>
+                  <div style="background:var(--card2);border:1px solid var(--border2);color:var(--text);padding:4px 12px;border-radius:14px;font-size:8px">&#9898; Optional</div>
                 </div>
-                <div class="tasks-view-btns">
-                  <div class="tasks-view-btn active">Kanban</div>
-                  <div class="tasks-view-btn">Liste</div>
+                <div style="display:flex;gap:6px;margin-left:auto">
+                  <div style="background:var(--red);color:#fff;padding:4px 12px;border-radius:6px;font-size:8px;font-weight:600">&#128202; Dashboard</div>
+                  <div style="background:var(--card2);border:1px solid var(--border2);color:var(--text);padding:4px 12px;border-radius:6px;font-size:8px">&#128203; Liste</div>
+                  <div class="tasks-new-btn">+ Neuer Task</div>
                 </div>
-                <div class="tasks-new-btn">+ Neuer Task</div>
               </div>
-              <div class="tasks-kanban">
-                <div class="kanban-col">
-                  <div class="kanban-col-header">TO DO <span class="kanban-col-count">0</span></div>
-                  <div class="kanban-empty"><div class="kanban-empty-icon">&#128203;</div>Keine Tasks</div>
-                </div>
-                <div class="kanban-col">
-                  <div class="kanban-col-header">IN PROGRESS <span class="kanban-col-count">1</span></div>
-                  <div class="kanban-card">
-                    <div class="kanban-card-title">BYCORE Webseite erstellen</div>
-                    <div class="kanban-card-desc">Produktwebseite mit Scroll-Animationen und 3D Effekten planen.</div>
-                    <div class="kanban-card-meta">
-                      <div class="kanban-date">&#128197; 10.3.2026</div>
-                      <div class="kanban-badge wichtig">&#128308; Wichtig</div>
-                    </div>
-                  </div>
-                </div>
-                <div class="kanban-col">
-                  <div class="kanban-col-header">DONE <span class="kanban-col-count">0</span></div>
-                  <div class="kanban-empty"><div class="kanban-empty-icon">&#128203;</div>Keine Tasks</div>
-                </div>
+              <div style="display:flex;flex-direction:column;align-items:center;justify-content:center;padding:40px;text-align:center">
+                <div style="font-size:28px;margin-bottom:8px;opacity:.5">&#128203;</div>
+                <div style="font-size:10px;color:var(--muted2);margin-bottom:12px">Keine Tasks vorhanden</div>
+                <div style="background:var(--red);color:#fff;padding:6px 16px;border-radius:6px;font-size:9px;font-weight:600;display:inline-block">Nichts</div>
               </div>
             </div>
           </div>
         </div>
 
-        <!-- MOCK 2: KALENDER -->
+        <!-- MOCK 3: KALENDER -->
         <div class="feat-mockup" id="mock3">
           <div class="app-titlebar"><div class="app-dots"><div class="dot dr"></div><div class="dot dy"></div><div class="dot dg"></div></div><div class="app-title">BYCORE &mdash; Kalender</div></div>
           <div class="app-wrap" style="height:520px">
@@ -715,7 +724,7 @@ body::after{content:'';position:fixed;inset:0;background-image:url("data:image/s
             </div>
             <div class="app-content">
               <div class="cal-header">
-                <div class="cal-title">&#128197; Kalender</div>
+                <div class="cal-title" style="font-size:14px;font-weight:700">Kalender</div>
                 <div class="cal-nav">
                   <div class="cal-nav-btn">&#8249;</div>
                   <div class="cal-month">M&auml;rz 2026</div>
@@ -730,13 +739,12 @@ body::after{content:'';position:fixed;inset:0;background-image:url("data:image/s
                     <div class="cal-wd">MO</div><div class="cal-wd">DI</div><div class="cal-wd">MI</div>
                     <div class="cal-wd">DO</div><div class="cal-wd">FR</div><div class="cal-wd">SA</div><div class="cal-wd">SO</div>
                   </div>
-                  <div class="cal-grid"><div class="cal-empty"></div><div class="cal-empty"></div><div class="cal-empty"></div><div class="cal-empty"></div><div class="cal-empty"></div><div class="cal-empty"></div><div class="cal-day ">1</div><div class="cal-day ">2</div><div class="cal-day ">3</div><div class="cal-day ">4</div><div class="cal-day cal-today">5</div><div class="cal-day ">6</div><div class="cal-day ">7</div><div class="cal-day ">8</div><div class="cal-day cal-has-event">9<div class="cal-dot"></div></div><div class="cal-day ">10</div><div class="cal-day ">11</div><div class="cal-day ">12</div><div class="cal-day ">13</div><div class="cal-day ">14</div><div class="cal-day ">15</div><div class="cal-day ">16</div><div class="cal-day cal-has-event">17<div class="cal-dot"></div></div><div class="cal-day ">18</div><div class="cal-day ">19</div><div class="cal-day ">20</div><div class="cal-day ">21</div><div class="cal-day ">22</div><div class="cal-day ">23</div><div class="cal-day cal-has-event">24<div class="cal-dot"></div></div><div class="cal-day ">25</div><div class="cal-day ">26</div><div class="cal-day ">27</div><div class="cal-day ">28</div><div class="cal-day ">29</div><div class="cal-day ">30</div><div class="cal-day ">31</div></div>
+                  <div class="cal-grid"><div class="cal-empty"></div><div class="cal-empty"></div><div class="cal-empty"></div><div class="cal-empty"></div><div class="cal-empty"></div><div class="cal-empty"></div><div class="cal-day">1</div><div class="cal-day">2</div><div class="cal-day">3</div><div class="cal-day">4</div><div class="cal-day">5</div><div class="cal-day">6</div><div class="cal-day">7</div><div class="cal-day">8</div><div class="cal-day">9</div><div class="cal-day">10</div><div class="cal-day">11</div><div class="cal-day">12</div><div class="cal-day">13</div><div class="cal-day">14</div><div class="cal-day">15</div><div class="cal-day cal-today">16</div><div class="cal-day">17</div><div class="cal-day">18</div><div class="cal-day">19</div><div class="cal-day">20</div><div class="cal-day">21</div><div class="cal-day">22</div><div class="cal-day">23</div><div class="cal-day">24</div><div class="cal-day">25</div><div class="cal-day">26</div><div class="cal-day">27</div><div class="cal-day">28</div><div class="cal-day">29</div><div class="cal-day">30</div><div class="cal-day">31</div></div>
                 </div>
                 <div class="cal-sidebar-panel">
-                  <div class="cal-panel-title">Montag</div>
-                  <div class="cal-panel-sub">2. M&auml;rz 2026</div>
-                  <div class="cal-event-item"><div class="cal-event-time">14:30</div><div class="cal-event-name">Team Standup</div></div>
-                  <div class="cal-event-item"><div class="cal-event-time">16:00</div><div class="cal-event-name">Design Review</div></div>
+                  <div class="cal-panel-title" style="font-size:10px;font-weight:600">Tagesansicht</div>
+                  <div style="color:var(--muted2);font-size:8px;margin-top:8px;font-style:italic">Keine Events an diesem Tag.</div>
+                  <div style="margin-top:12px"><div style="background:var(--red);color:#fff;padding:5px 12px;border-radius:6px;font-size:8px;text-align:center;font-weight:500">+ Event erstellen</div></div>
                 </div>
               </div>
             </div>
@@ -745,7 +753,7 @@ body::after{content:'';position:fixed;inset:0;background-image:url("data:image/s
 
         <!-- MOCK 4: TEXTVERARBEITUNG -->
         <div class="feat-mockup" id="mock4">
-          <div class="app-titlebar"><div class="app-dots"><div class="dot dr"></div><div class="dot dy"></div><div class="dot dg"></div></div><div class="app-title">BYCORE &mdash; Textverarbeitung</div></div>
+          <div class="app-titlebar"><div class="app-dots"><div class="dot dr"></div><div class="dot dy"></div><div class="dot dg"></div></div><div class="app-title">BYCORE &mdash; Dokumente</div></div>
           <div class="app-wrap" style="height:520px">
             <div class="app-sidebar" style="width:150px">
               <div class="sb-logo"><div class="sb-logo-box">B</div><div class="sb-logo-text">BYCORE</div></div>
@@ -765,24 +773,31 @@ body::after{content:'';position:fixed;inset:0;background-image:url("data:image/s
               <div class="sb-section" style="margin-top:6px">EINSTELLUNGEN</div>
               <div class="sb-item"><div class="sb-item-icon">&#9881;</div>Settings</div>
             </div>
-            <div class="app-content">
-              <div style="padding:10px 14px;border-bottom:1px solid var(--border2);display:flex;align-items:center;gap:8px;font-size:8px;color:var(--muted2)">
-                <div style="font-size:10px;font-weight:600;color:var(--text)">&#128221; Textverarbeitung</div>
-                <div style="margin-left:auto;display:flex;gap:6px">
-                  <div style="background:var(--card2);padding:3px 8px;border-radius:4px;border:1px solid var(--border2);cursor:pointer"><b>B</b></div>
-                  <div style="background:var(--card2);padding:3px 8px;border-radius:4px;border:1px solid var(--border2);cursor:pointer"><i>I</i></div>
-                  <div style="background:var(--card2);padding:3px 8px;border-radius:4px;border:1px solid var(--border2);cursor:pointer"><u>U</u></div>
-                  <div style="background:var(--card2);padding:3px 8px;border-radius:4px;border:1px solid var(--border2);cursor:pointer">H1</div>
-                  <div style="background:var(--card2);padding:3px 8px;border-radius:4px;border:1px solid var(--border2);cursor:pointer">H2</div>
-                  <div style="background:var(--card2);padding:3px 8px;border-radius:4px;border:1px solid var(--border2);cursor:pointer">&#128206;</div>
+            <div class="app-content" style="display:flex">
+              <div style="width:130px;border-right:1px solid var(--border2);padding:8px">
+                <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:6px"><div style="font-size:10px;font-weight:600;color:var(--text)">&#128221; Dokumente</div><div style="background:var(--red);color:#fff;padding:2px 8px;border-radius:4px;font-size:7px">+ Neu</div></div>
+                <div style="background:var(--card2);border:1px solid var(--red);border-radius:6px;padding:6px 8px;margin-bottom:4px;font-size:8px">
+                  <div style="color:var(--text);font-weight:500">Unbenanntes Dokument</div>
+                  <div style="color:var(--muted2);font-size:6px;margin-top:2px">0 W&ouml;rter</div>
                 </div>
               </div>
-              <div style="padding:20px 30px;font-size:9px;line-height:1.7;color:var(--text)">
-                <div style="font-size:14px;font-weight:700;margin-bottom:8px">Projektdokumentation</div>
-                <div style="font-size:10px;font-weight:600;margin-bottom:4px;color:var(--red)">1. Einleitung</div>
-                <div style="margin-bottom:10px">Dieses Dokument beschreibt die technische Architektur und die geplanten Features f&uuml;r BYCORE V2. Es dient als Grundlage f&uuml;r die weitere Entwicklung.</div>
-                <div style="font-size:10px;font-weight:600;margin-bottom:4px;color:var(--red)">2. Technologie-Stack</div>
-                <div>&#8226; Frontend: Tauri v2 + WebView<br>&#8226; Backend: Rust<br>&#8226; Datenbank: SQLite<br>&#8226; Styling: Custom CSS</div>
+              <div style="flex:1;display:flex;flex-direction:column">
+                <div style="padding:6px 10px;border-bottom:1px solid var(--border2);display:flex;align-items:center;gap:4px;font-size:8px;color:var(--text)">
+                  <span style="font-weight:600">Unbenanntes Dokument</span>
+                  <span style="color:var(--muted2);margin-left:4px">Text</span>
+                  <div style="margin-left:auto;display:flex;gap:4px">
+                    <div style="background:var(--card2);padding:2px 6px;border-radius:3px;border:1px solid var(--border2);font-size:7px"><b>B</b></div>
+                    <div style="background:var(--card2);padding:2px 6px;border-radius:3px;border:1px solid var(--border2);font-size:7px"><i>I</i></div>
+                    <div style="background:var(--card2);padding:2px 6px;border-radius:3px;border:1px solid var(--border2);font-size:7px"><u>U</u></div>
+                    <div style="background:var(--card2);padding:2px 6px;border-radius:3px;border:1px solid var(--border2);font-size:7px">H1</div>
+                    <div style="background:var(--card2);padding:2px 6px;border-radius:3px;border:1px solid var(--border2);font-size:7px">H2</div>
+                    <div style="background:var(--card2);padding:2px 6px;border-radius:3px;border:1px solid var(--border2);font-size:7px">&#128206;</div>
+                    <div style="background:var(--red);color:#fff;padding:2px 8px;border-radius:3px;font-size:7px;font-weight:600">&#128424; Speichern</div>
+                  </div>
+                </div>
+                <div style="flex:1;background:var(--bg2);padding:20px 24px">
+                  <div style="color:var(--muted2);font-size:9px;font-style:italic;opacity:.5">Beginne hier zu schreiben...</div>
+                </div>
               </div>
             </div>
           </div>
@@ -810,43 +825,41 @@ body::after{content:'';position:fixed;inset:0;background-image:url("data:image/s
               <div class="sb-section" style="margin-top:6px">EINSTELLUNGEN</div>
               <div class="sb-item"><div class="sb-item-icon">&#9881;</div>Settings</div>
             </div>
-            <div class="app-content">
-              <div style="padding:10px 14px;border-bottom:1px solid var(--border2);display:flex;align-items:center;gap:8px">
-                <div style="font-size:10px;font-weight:600;color:var(--text)">&#128202; Tabellen</div>
-                <div style="margin-left:auto;font-size:8px;background:var(--red);color:#fff;padding:3px 10px;border-radius:4px">+ Neue Tabelle</div>
+            <div class="app-content" style="display:flex">
+              <div style="width:130px;border-right:1px solid var(--border2);padding:8px">
+                <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:6px"><div style="font-size:10px;font-weight:600;color:var(--text)">&#128202; Tabellen</div><div style="background:var(--red);color:#fff;padding:2px 8px;border-radius:4px;font-size:7px">+ Neu</div></div>
+                <div style="background:var(--card2);border:1px solid var(--red);border-radius:6px;padding:6px 8px;font-size:8px">
+                  <div style="color:var(--text);font-weight:500">Neue Tabelle</div>
+                </div>
               </div>
-              <div style="padding:0">
-                <div style="display:grid;grid-template-columns:30px repeat(5,1fr);font-size:8px;text-align:center">
-                  <div style="padding:6px;background:var(--bg2);border-bottom:1px solid var(--border2);border-right:1px solid var(--border2)"></div>
-                  <div style="padding:6px;background:var(--bg2);border-bottom:1px solid var(--border2);border-right:1px solid var(--border2);font-weight:600;color:var(--muted2)">A</div>
-                  <div style="padding:6px;background:var(--bg2);border-bottom:1px solid var(--border2);border-right:1px solid var(--border2);font-weight:600;color:var(--muted2)">B</div>
-                  <div style="padding:6px;background:var(--bg2);border-bottom:1px solid var(--border2);border-right:1px solid var(--border2);font-weight:600;color:var(--muted2)">C</div>
-                  <div style="padding:6px;background:var(--bg2);border-bottom:1px solid var(--border2);border-right:1px solid var(--border2);font-weight:600;color:var(--muted2)">D</div>
-                  <div style="padding:6px;background:var(--bg2);border-bottom:1px solid var(--border2);font-weight:600;color:var(--muted2)">E</div>
-                  <div style="padding:6px;background:var(--bg2);border-bottom:1px solid var(--border2);border-right:1px solid var(--border2);font-weight:600;color:var(--muted2)">1</div>
-                  <div style="padding:6px;border-bottom:1px solid var(--border2);border-right:1px solid var(--border2);color:var(--text);font-weight:600">Produkt</div>
-                  <div style="padding:6px;border-bottom:1px solid var(--border2);border-right:1px solid var(--border2);color:var(--text);font-weight:600">Menge</div>
-                  <div style="padding:6px;border-bottom:1px solid var(--border2);border-right:1px solid var(--border2);color:var(--text);font-weight:600">Preis</div>
-                  <div style="padding:6px;border-bottom:1px solid var(--border2);border-right:1px solid var(--border2);color:var(--text);font-weight:600">Gesamt</div>
-                  <div style="padding:6px;border-bottom:1px solid var(--border2);color:var(--text);font-weight:600">Status</div>
-                  <div style="padding:6px;background:var(--bg2);border-bottom:1px solid var(--border2);border-right:1px solid var(--border2);font-weight:600;color:var(--muted2)">2</div>
-                  <div style="padding:6px;border-bottom:1px solid var(--border2);border-right:1px solid var(--border2);color:var(--text)">Laptop</div>
-                  <div style="padding:6px;border-bottom:1px solid var(--border2);border-right:1px solid var(--border2);color:var(--text)">2</div>
-                  <div style="padding:6px;border-bottom:1px solid var(--border2);border-right:1px solid var(--border2);color:var(--text)">999&euro;</div>
-                  <div style="padding:6px;border-bottom:1px solid var(--border2);border-right:1px solid var(--border2);color:var(--red);font-weight:600">1.998&euro;</div>
-                  <div style="padding:6px;border-bottom:1px solid var(--border2);color:#4ade80;font-size:7px">&#9679; Bestellt</div>
-                  <div style="padding:6px;background:var(--bg2);border-bottom:1px solid var(--border2);border-right:1px solid var(--border2);font-weight:600;color:var(--muted2)">3</div>
-                  <div style="padding:6px;border-bottom:1px solid var(--border2);border-right:1px solid var(--border2);color:var(--text)">Monitor</div>
-                  <div style="padding:6px;border-bottom:1px solid var(--border2);border-right:1px solid var(--border2);color:var(--text)">3</div>
-                  <div style="padding:6px;border-bottom:1px solid var(--border2);border-right:1px solid var(--border2);color:var(--text)">349&euro;</div>
-                  <div style="padding:6px;border-bottom:1px solid var(--border2);border-right:1px solid var(--border2);color:var(--red);font-weight:600">1.047&euro;</div>
-                  <div style="padding:6px;border-bottom:1px solid var(--border2);color:#facc15;font-size:7px">&#9679; Offen</div>
-                  <div style="padding:6px;background:var(--bg2);border-bottom:1px solid var(--border2);border-right:1px solid var(--border2);font-weight:600;color:var(--muted2)">4</div>
-                  <div style="padding:6px;border-bottom:1px solid var(--border2);border-right:1px solid var(--border2);color:var(--text)">Tastatur</div>
-                  <div style="padding:6px;border-bottom:1px solid var(--border2);border-right:1px solid var(--border2);color:var(--text)">5</div>
-                  <div style="padding:6px;border-bottom:1px solid var(--border2);border-right:1px solid var(--border2);color:var(--text)">89&euro;</div>
-                  <div style="padding:6px;border-bottom:1px solid var(--border2);border-right:1px solid var(--border2);color:var(--red);font-weight:600">445&euro;</div>
-                  <div style="padding:6px;border-bottom:1px solid var(--border2);color:#4ade80;font-size:7px">&#9679; Bestellt</div>
+              <div style="flex:1;display:flex;flex-direction:column">
+                <div style="padding:4px 8px;border-bottom:1px solid var(--border2);display:flex;align-items:center;gap:4px;font-size:7px;color:var(--muted2)">
+                  <span style="font-weight:600;color:var(--text)">Neue Tabelle</span>
+                  <span style="margin-left:4px">SUM</span> <span>AVERAGE</span> <span>COUNT</span> <span>A &rarr; Z</span>
+                  <div style="margin-left:auto;background:var(--red);color:#fff;padding:2px 8px;border-radius:3px;font-size:7px">&#128424; Speichern</div>
+                </div>
+                <div style="flex:1;overflow:hidden">
+                  <div style="display:grid;grid-template-columns:24px repeat(8,1fr);font-size:7px;text-align:center">
+                    <div style="padding:4px;background:var(--bg2);border-bottom:1px solid var(--border2);border-right:1px solid var(--border2)"></div>
+                    <div style="padding:4px;background:var(--bg2);border-bottom:1px solid var(--border2);border-right:1px solid var(--border2);color:var(--muted2);font-weight:600">A</div>
+                    <div style="padding:4px;background:var(--bg2);border-bottom:1px solid var(--border2);border-right:1px solid var(--border2);color:var(--muted2);font-weight:600">B</div>
+                    <div style="padding:4px;background:var(--bg2);border-bottom:1px solid var(--border2);border-right:1px solid var(--border2);color:var(--muted2);font-weight:600">C</div>
+                    <div style="padding:4px;background:var(--bg2);border-bottom:1px solid var(--border2);border-right:1px solid var(--border2);color:var(--muted2);font-weight:600">D</div>
+                    <div style="padding:4px;background:var(--bg2);border-bottom:1px solid var(--border2);border-right:1px solid var(--border2);color:var(--muted2);font-weight:600">E</div>
+                    <div style="padding:4px;background:var(--bg2);border-bottom:1px solid var(--border2);border-right:1px solid var(--border2);color:var(--muted2);font-weight:600">F</div>
+                    <div style="padding:4px;background:var(--bg2);border-bottom:1px solid var(--border2);border-right:1px solid var(--border2);color:var(--muted2);font-weight:600">G</div>
+                    <div style="padding:4px;background:var(--bg2);border-bottom:1px solid var(--border2);color:var(--muted2);font-weight:600">H</div>
+                    <div style="padding:4px;background:var(--bg2);border-bottom:1px solid var(--border2);border-right:1px solid var(--border2);color:var(--muted2);font-weight:600">1</div>
+                    <div style="padding:4px;border-bottom:1px solid var(--border2);border-right:1px solid var(--border2)"></div><div style="padding:4px;border-bottom:1px solid var(--border2);border-right:1px solid var(--border2)"></div><div style="padding:4px;border-bottom:1px solid var(--border2);border-right:1px solid var(--border2)"></div><div style="padding:4px;border-bottom:1px solid var(--border2);border-right:1px solid var(--border2)"></div><div style="padding:4px;border-bottom:1px solid var(--border2);border-right:1px solid var(--border2)"></div><div style="padding:4px;border-bottom:1px solid var(--border2);border-right:1px solid var(--border2)"></div><div style="padding:4px;border-bottom:1px solid var(--border2);border-right:1px solid var(--border2)"></div><div style="padding:4px;border-bottom:1px solid var(--border2)"></div>
+                    <div style="padding:4px;background:var(--bg2);border-bottom:1px solid var(--border2);border-right:1px solid var(--border2);color:var(--muted2);font-weight:600">2</div>
+                    <div style="padding:4px;border-bottom:1px solid var(--border2);border-right:1px solid var(--border2)"></div><div style="padding:4px;border-bottom:1px solid var(--border2);border-right:1px solid var(--border2)"></div><div style="padding:4px;border-bottom:1px solid var(--border2);border-right:1px solid var(--border2)"></div><div style="padding:4px;border-bottom:1px solid var(--border2);border-right:1px solid var(--border2)"></div><div style="padding:4px;border-bottom:1px solid var(--border2);border-right:1px solid var(--border2)"></div><div style="padding:4px;border-bottom:1px solid var(--border2);border-right:1px solid var(--border2)"></div><div style="padding:4px;border-bottom:1px solid var(--border2);border-right:1px solid var(--border2)"></div><div style="padding:4px;border-bottom:1px solid var(--border2)"></div>
+                    <div style="padding:4px;background:var(--bg2);border-bottom:1px solid var(--border2);border-right:1px solid var(--border2);color:var(--muted2);font-weight:600">3</div>
+                    <div style="padding:4px;border-bottom:1px solid var(--border2);border-right:1px solid var(--border2)"></div><div style="padding:4px;border-bottom:1px solid var(--border2);border-right:1px solid var(--border2)"></div><div style="padding:4px;border-bottom:1px solid var(--border2);border-right:1px solid var(--border2)"></div><div style="padding:4px;border-bottom:1px solid var(--border2);border-right:1px solid var(--border2)"></div><div style="padding:4px;border-bottom:1px solid var(--border2);border-right:1px solid var(--border2)"></div><div style="padding:4px;border-bottom:1px solid var(--border2);border-right:1px solid var(--border2)"></div><div style="padding:4px;border-bottom:1px solid var(--border2);border-right:1px solid var(--border2)"></div><div style="padding:4px;border-bottom:1px solid var(--border2)"></div>
+                    <div style="padding:4px;background:var(--bg2);border-bottom:1px solid var(--border2);border-right:1px solid var(--border2);color:var(--muted2);font-weight:600">4</div>
+                    <div style="padding:4px;border-bottom:1px solid var(--border2);border-right:1px solid var(--border2)"></div><div style="padding:4px;border-bottom:1px solid var(--border2);border-right:1px solid var(--border2)"></div><div style="padding:4px;border-bottom:1px solid var(--border2);border-right:1px solid var(--border2)"></div><div style="padding:4px;border-bottom:1px solid var(--border2);border-right:1px solid var(--border2)"></div><div style="padding:4px;border-bottom:1px solid var(--border2);border-right:1px solid var(--border2)"></div><div style="padding:4px;border-bottom:1px solid var(--border2);border-right:1px solid var(--border2)"></div><div style="padding:4px;border-bottom:1px solid var(--border2);border-right:1px solid var(--border2)"></div><div style="padding:4px;border-bottom:1px solid var(--border2)"></div>
+                    <div style="padding:4px;background:var(--bg2);border-bottom:1px solid var(--border2);border-right:1px solid var(--border2);color:var(--muted2);font-weight:600">5</div>
+                    <div style="padding:4px;border-bottom:1px solid var(--border2);border-right:1px solid var(--border2)"></div><div style="padding:4px;border-bottom:1px solid var(--border2);border-right:1px solid var(--border2)"></div><div style="padding:4px;border-bottom:1px solid var(--border2);border-right:1px solid var(--border2)"></div><div style="padding:4px;border-bottom:1px solid var(--border2);border-right:1px solid var(--border2)"></div><div style="padding:4px;border-bottom:1px solid var(--border2);border-right:1px solid var(--border2)"></div><div style="padding:4px;border-bottom:1px solid var(--border2);border-right:1px solid var(--border2)"></div><div style="padding:4px;border-bottom:1px solid var(--border2);border-right:1px solid var(--border2)"></div><div style="padding:4px;border-bottom:1px solid var(--border2)"></div>
+                  </div>
                 </div>
               </div>
             </div>
@@ -876,30 +889,27 @@ body::after{content:'';position:fixed;inset:0;background-image:url("data:image/s
               <div class="sb-item"><div class="sb-item-icon">&#9881;</div>Settings</div>
             </div>
             <div class="app-content" style="display:flex">
-              <div style="width:70px;background:var(--bg2);border-right:1px solid var(--border2);padding:8px 6px;display:flex;flex-direction:column;gap:6px">
-                <div style="background:var(--card2);border:2px solid var(--red);border-radius:4px;padding:8px 4px;text-align:center;font-size:6px;color:var(--text)">
-                  <div style="font-weight:700;font-size:7px;margin-bottom:2px">BYCORE</div>
-                  <div>V2 Launch</div>
-                </div>
-                <div style="background:var(--card2);border:1px solid var(--border2);border-radius:4px;padding:8px 4px;text-align:center;font-size:6px;color:var(--muted2)">
-                  <div style="font-size:7px;margin-bottom:2px">Features</div>
-                  <div>&#8226; &#8226; &#8226;</div>
-                </div>
-                <div style="background:var(--card2);border:1px solid var(--border2);border-radius:4px;padding:8px 4px;text-align:center;font-size:6px;color:var(--muted2)">
-                  <div style="font-size:7px;margin-bottom:2px">Roadmap</div>
-                  <div>Q2 2026</div>
+              <div style="width:130px;border-right:1px solid var(--border2);padding:8px">
+                <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:6px"><div style="font-size:10px;font-weight:600;color:var(--text)">&#128253; Pr&auml;sentationen</div><div style="background:var(--red);color:#fff;padding:2px 8px;border-radius:4px;font-size:7px">+ Neu</div></div>
+                <div style="background:var(--card2);border:1px solid var(--red);border-radius:6px;padding:6px 8px;font-size:8px">
+                  <div style="color:var(--text);font-weight:500">Neue Pr&auml;sentation</div>
                 </div>
               </div>
               <div style="flex:1;display:flex;flex-direction:column">
-                <div style="padding:8px 14px;border-bottom:1px solid var(--border2);display:flex;align-items:center;gap:8px;font-size:8px">
-                  <div style="font-size:10px;font-weight:600;color:var(--text)">&#128253; Pr&auml;sentationen</div>
-                  <div style="margin-left:auto;font-size:8px;color:var(--muted2)">Folie 1 / 3</div>
+                <div style="padding:4px 8px;border-bottom:1px solid var(--border2);display:flex;align-items:center;gap:4px;font-size:7px;color:var(--muted2)">
+                  <span style="font-weight:600;color:var(--text)">Neue Pr&auml;sentation</span>
+                  <div style="margin-left:auto;display:flex;gap:4px">
+                    <div style="background:var(--card2);padding:2px 6px;border-radius:3px;border:1px solid var(--border2);font-size:7px">Folie</div>
+                    <div style="background:var(--card2);padding:2px 6px;border-radius:3px;border:1px solid var(--border2);font-size:7px">Bild</div>
+                    <div style="background:var(--card2);padding:2px 6px;border-radius:3px;border:1px solid var(--border2);font-size:7px">Text</div>
+                    <div style="background:var(--card2);padding:2px 6px;border-radius:3px;border:1px solid var(--border2);font-size:7px">Form</div>
+                    <div style="background:var(--red);color:#fff;padding:2px 8px;border-radius:3px;font-size:7px;font-weight:600">&#9654; Pr&auml;sentieren</div>
+                  </div>
                 </div>
-                <div style="flex:1;display:flex;align-items:center;justify-content:center;padding:20px">
-                  <div style="background:var(--card2);border:1px solid var(--border2);border-radius:8px;width:100%;max-width:340px;padding:30px 20px;text-align:center">
-                    <div style="font-size:18px;font-weight:800;color:var(--red);margin-bottom:6px">BYCORE</div>
-                    <div style="font-size:12px;font-weight:600;color:var(--text);margin-bottom:4px">Version 2 Launch</div>
-                    <div style="font-size:8px;color:var(--muted2)">Dein digitales Hauptquartier &mdash; neu gedacht.</div>
+                <div style="flex:1;display:flex;align-items:center;justify-content:center;padding:20px;background:var(--bg2)">
+                  <div style="background:var(--red);border-radius:8px;width:100%;max-width:300px;padding:40px 24px;text-align:center;opacity:.85">
+                    <div style="font-size:7px;letter-spacing:.15em;color:#ffffff99;text-transform:uppercase;margin-bottom:4px">-----</div>
+                    <div style="font-size:10px;color:#fff;margin-top:12px">Neue Folie Inhalt hier eingeben...</div>
                   </div>
                 </div>
               </div>
@@ -907,9 +917,9 @@ body::after{content:'';position:fixed;inset:0;background-image:url("data:image/s
           </div>
         </div>
 
-        <!-- MOCK 7: POMODORO + HABITS -->
+        <!-- MOCK 7: POMODORO -->
         <div class="feat-mockup" id="mock7">
-          <div class="app-titlebar"><div class="app-dots"><div class="dot dr"></div><div class="dot dy"></div><div class="dot dg"></div></div><div class="app-title">BYCORE &mdash; Pomodoro + Habits</div></div>
+          <div class="app-titlebar"><div class="app-dots"><div class="dot dr"></div><div class="dot dy"></div><div class="dot dg"></div></div><div class="app-title">BYCORE &mdash; Pomodoro</div></div>
           <div class="app-wrap" style="height:520px">
             <div class="app-sidebar" style="width:150px">
               <div class="sb-logo"><div class="sb-logo-box">B</div><div class="sb-logo-text">BYCORE</div></div>
@@ -929,35 +939,34 @@ body::after{content:'';position:fixed;inset:0;background-image:url("data:image/s
               <div class="sb-section" style="margin-top:6px">EINSTELLUNGEN</div>
               <div class="sb-item"><div class="sb-item-icon">&#9881;</div>Settings</div>
             </div>
-            <div class="app-content">
-              <div style="padding:10px 14px;border-bottom:1px solid var(--border2);display:flex;align-items:center">
-                <div style="font-size:10px;font-weight:600;color:var(--text)">&#9202; Pomodoro Timer</div>
-              </div>
-              <div style="display:flex;gap:0;height:calc(100% - 36px)">
-                <div style="flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:20px">
-                  <div style="width:100px;height:100px;border-radius:50%;border:3px solid var(--red);display:flex;align-items:center;justify-content:center;flex-direction:column;margin-bottom:12px">
-                    <div style="font-size:22px;font-weight:700;color:var(--text);font-family:var(--mono)">25:00</div>
-                    <div style="font-size:7px;color:var(--muted2)">FOKUS</div>
-                  </div>
-                  <div style="display:flex;gap:6px">
-                    <div style="background:var(--red);color:#fff;padding:5px 14px;border-radius:6px;font-size:8px;font-weight:600;cursor:pointer">&#9654; Start</div>
-                    <div style="background:var(--card2);color:var(--text);padding:5px 14px;border-radius:6px;font-size:8px;border:1px solid var(--border2);cursor:pointer">Reset</div>
-                  </div>
-                  <div style="display:flex;gap:8px;margin-top:10px;font-size:7px;color:var(--muted2)">
-                    <div style="padding:3px 8px;background:var(--card2);border:1px solid var(--red);border-radius:4px;color:var(--red)">25 Min</div>
-                    <div style="padding:3px 8px;background:var(--card2);border:1px solid var(--border2);border-radius:4px">15 Min</div>
-                    <div style="padding:3px 8px;background:var(--card2);border:1px solid var(--border2);border-radius:4px">50 Min</div>
-                  </div>
+            <div class="app-content" style="display:flex;flex-direction:column;align-items:center;justify-content:center;padding:16px">
+              <div style="font-size:8px;color:var(--red);letter-spacing:.15em;text-transform:uppercase;margin-bottom:8px;font-weight:600">FOKUS</div>
+              <div style="width:120px;height:120px;border-radius:50%;background:conic-gradient(var(--muted2) 0%,var(--muted2) 100%);display:flex;align-items:center;justify-content:center;margin-bottom:14px;position:relative">
+                <div style="width:106px;height:106px;border-radius:50%;background:var(--bg2);display:flex;align-items:center;justify-content:center;flex-direction:column">
+                  <div style="font-size:28px;font-weight:700;color:var(--text);font-family:var(--mono)">25:00</div>
                 </div>
-                <div style="width:1px;background:var(--border2)"></div>
-                <div style="flex:1;padding:14px">
-                  <div style="font-size:9px;font-weight:600;color:var(--text);margin-bottom:8px">&#127919; Habits Tracker</div>
-                  <div style="display:flex;flex-direction:column;gap:6px;font-size:8px">
-                    <div style="display:flex;align-items:center;gap:6px;background:var(--card2);padding:6px 8px;border-radius:6px;border:1px solid var(--border2)"><div style="width:14px;height:14px;border-radius:4px;background:var(--red);display:flex;align-items:center;justify-content:center;color:#fff;font-size:8px">&#10003;</div><span style="color:var(--text)">30 Min Lesen</span><span style="margin-left:auto;color:var(--muted2)">5/7</span></div>
-                    <div style="display:flex;align-items:center;gap:6px;background:var(--card2);padding:6px 8px;border-radius:6px;border:1px solid var(--border2)"><div style="width:14px;height:14px;border-radius:4px;background:var(--red);display:flex;align-items:center;justify-content:center;color:#fff;font-size:8px">&#10003;</div><span style="color:var(--text)">Sport</span><span style="margin-left:auto;color:var(--muted2)">3/7</span></div>
-                    <div style="display:flex;align-items:center;gap:6px;background:var(--card2);padding:6px 8px;border-radius:6px;border:1px solid var(--border2)"><div style="width:14px;height:14px;border-radius:4px;border:1px solid var(--border2);background:transparent"></div><span style="color:var(--text)">Meditation</span><span style="margin-left:auto;color:var(--muted2)">1/7</span></div>
-                    <div style="display:flex;align-items:center;gap:6px;background:var(--card2);padding:6px 8px;border-radius:6px;border:1px solid var(--border2)"><div style="width:14px;height:14px;border-radius:4px;border:1px solid var(--border2);background:transparent"></div><span style="color:var(--text)">Coding &uuml;ben</span><span style="margin-left:auto;color:var(--muted2)">6/7</span></div>
-                  </div>
+              </div>
+              <div style="display:flex;gap:6px;margin-bottom:12px">
+                <div style="background:var(--red);color:#fff;padding:6px 16px;border-radius:6px;font-size:8px;font-weight:600">&#9654; Start</div>
+                <div style="background:var(--card2);color:var(--text);padding:6px 16px;border-radius:6px;font-size:8px;border:1px solid var(--border2)">&#8635; Reset</div>
+                <div style="background:var(--card2);color:var(--text);padding:6px 16px;border-radius:6px;font-size:8px;border:1px solid var(--border2)">&#9724; Stop</div>
+              </div>
+              <div style="display:flex;gap:6px;margin-bottom:16px;font-size:7px">
+                <div style="background:var(--red);color:#fff;padding:3px 10px;border-radius:4px">Fokus</div>
+                <div style="background:var(--card2);border:1px solid var(--border2);color:var(--text);padding:3px 10px;border-radius:4px">Lange Pause</div>
+              </div>
+              <div style="width:200px;display:flex;flex-direction:column;gap:10px;font-size:8px">
+                <div>
+                  <div style="display:flex;justify-content:space-between;color:var(--text);margin-bottom:4px"><span>FOKUS</span><span style="background:var(--card2);border:1px solid var(--border2);padding:2px 8px;border-radius:4px">25</span></div>
+                  <div style="height:4px;background:var(--muted2);border-radius:2px"><div style="height:100%;width:50%;background:var(--red);border-radius:2px"></div></div>
+                </div>
+                <div>
+                  <div style="display:flex;justify-content:space-between;color:var(--text);margin-bottom:4px"><span>PAUSE</span><span style="background:var(--card2);border:1px solid var(--border2);padding:2px 8px;border-radius:4px">5</span></div>
+                  <div style="height:4px;background:var(--muted2);border-radius:2px"><div style="height:100%;width:16%;background:var(--red);border-radius:2px"></div></div>
+                </div>
+                <div>
+                  <div style="display:flex;justify-content:space-between;color:var(--text);margin-bottom:4px"><span>LANGE PAUSE</span><span style="background:var(--card2);border:1px solid var(--border2);padding:2px 8px;border-radius:4px">15</span></div>
+                  <div style="height:4px;background:var(--muted2);border-radius:2px"><div style="height:100%;width:30%;background:var(--red);border-radius:2px"></div></div>
                 </div>
               </div>
             </div>
@@ -986,32 +995,41 @@ body::after{content:'';position:fixed;inset:0;background-image:url("data:image/s
               <div class="sb-section" style="margin-top:6px">EINSTELLUNGEN</div>
               <div class="sb-item"><div class="sb-item-icon">&#9881;</div>Settings</div>
             </div>
-            <div class="app-content" style="display:flex;align-items:center;justify-content:center;padding:20px">
-              <div style="width:200px">
-                <div style="font-size:10px;font-weight:600;color:var(--text);margin-bottom:10px">&#128425; Rechner</div>
-                <div style="background:var(--card2);border:1px solid var(--border2);border-radius:8px;padding:12px;text-align:right;margin-bottom:8px;font-size:8px;color:var(--muted2)">128 + 256</div>
-                <div style="background:var(--bg2);border:1px solid var(--border2);border-radius:8px;padding:12px;text-align:right;margin-bottom:12px;font-size:20px;font-weight:700;color:var(--text);font-family:var(--mono)">384</div>
-                <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:4px;font-size:9px">
-                  <div style="background:var(--card2);border:1px solid var(--border2);border-radius:6px;padding:10px 0;text-align:center;color:var(--red);font-weight:600">C</div>
-                  <div style="background:var(--card2);border:1px solid var(--border2);border-radius:6px;padding:10px 0;text-align:center;color:var(--muted2)">(</div>
-                  <div style="background:var(--card2);border:1px solid var(--border2);border-radius:6px;padding:10px 0;text-align:center;color:var(--muted2)">)</div>
-                  <div style="background:var(--card2);border:1px solid var(--border2);border-radius:6px;padding:10px 0;text-align:center;color:var(--red);font-weight:600">&divide;</div>
-                  <div style="background:var(--card2);border:1px solid var(--border2);border-radius:6px;padding:10px 0;text-align:center;color:var(--text)">7</div>
-                  <div style="background:var(--card2);border:1px solid var(--border2);border-radius:6px;padding:10px 0;text-align:center;color:var(--text)">8</div>
-                  <div style="background:var(--card2);border:1px solid var(--border2);border-radius:6px;padding:10px 0;text-align:center;color:var(--text)">9</div>
-                  <div style="background:var(--card2);border:1px solid var(--border2);border-radius:6px;padding:10px 0;text-align:center;color:var(--red);font-weight:600">&times;</div>
-                  <div style="background:var(--card2);border:1px solid var(--border2);border-radius:6px;padding:10px 0;text-align:center;color:var(--text)">4</div>
-                  <div style="background:var(--card2);border:1px solid var(--border2);border-radius:6px;padding:10px 0;text-align:center;color:var(--text)">5</div>
-                  <div style="background:var(--card2);border:1px solid var(--border2);border-radius:6px;padding:10px 0;text-align:center;color:var(--text)">6</div>
-                  <div style="background:var(--card2);border:1px solid var(--border2);border-radius:6px;padding:10px 0;text-align:center;color:var(--red);font-weight:600">&minus;</div>
-                  <div style="background:var(--card2);border:1px solid var(--border2);border-radius:6px;padding:10px 0;text-align:center;color:var(--text)">1</div>
-                  <div style="background:var(--card2);border:1px solid var(--border2);border-radius:6px;padding:10px 0;text-align:center;color:var(--text)">2</div>
-                  <div style="background:var(--card2);border:1px solid var(--border2);border-radius:6px;padding:10px 0;text-align:center;color:var(--text)">3</div>
-                  <div style="background:var(--card2);border:1px solid var(--border2);border-radius:6px;padding:10px 0;text-align:center;color:var(--red);font-weight:600">+</div>
-                  <div style="background:var(--card2);border:1px solid var(--border2);border-radius:6px;padding:10px 0;text-align:center;color:var(--text)">0</div>
-                  <div style="background:var(--card2);border:1px solid var(--border2);border-radius:6px;padding:10px 0;text-align:center;color:var(--text)">.</div>
-                  <div style="background:var(--red);border-radius:6px;padding:10px 0;text-align:center;color:#fff;font-weight:600;grid-column:span 2">=</div>
+            <div class="app-content" style="display:flex">
+              <div style="flex:1;display:flex;align-items:center;justify-content:center;padding:16px">
+                <div style="width:190px">
+                  <div style="background:var(--card2);border:1px solid var(--border2);border-radius:10px;padding:14px;text-align:right;margin-bottom:10px">
+                    <div style="font-size:28px;font-weight:700;color:var(--text);font-family:var(--mono)">0</div>
+                  </div>
+                  <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:4px;font-size:9px">
+                    <div style="background:var(--card2);border:1px solid var(--border2);border-radius:6px;padding:10px 0;text-align:center;color:var(--muted2)">mc</div>
+                    <div style="background:var(--card2);border:1px solid var(--border2);border-radius:6px;padding:10px 0;text-align:center;color:var(--muted2)">m+</div>
+                    <div style="background:var(--card2);border:1px solid var(--border2);border-radius:6px;padding:10px 0;text-align:center;color:var(--muted2)">%</div>
+                    <div style="background:var(--card2);border:1px solid var(--border2);border-radius:6px;padding:10px 0;text-align:center;color:var(--red);font-weight:600">&divide;</div>
+                    <div style="background:var(--card2);border:1px solid var(--border2);border-radius:6px;padding:10px 0;text-align:center;color:var(--red);font-weight:600">C</div>
+                    <div style="background:var(--card2);border:1px solid var(--border2);border-radius:6px;padding:10px 0;text-align:center;color:var(--muted2)">(</div>
+                    <div style="background:var(--card2);border:1px solid var(--border2);border-radius:6px;padding:10px 0;text-align:center;color:var(--muted2)">)</div>
+                    <div style="background:var(--card2);border:1px solid var(--border2);border-radius:6px;padding:10px 0;text-align:center;color:var(--red);font-weight:600">&times;</div>
+                    <div style="background:var(--card2);border:1px solid var(--border2);border-radius:6px;padding:10px 0;text-align:center;color:var(--text)">7</div>
+                    <div style="background:var(--card2);border:1px solid var(--border2);border-radius:6px;padding:10px 0;text-align:center;color:var(--text)">8</div>
+                    <div style="background:var(--card2);border:1px solid var(--border2);border-radius:6px;padding:10px 0;text-align:center;color:var(--text)">9</div>
+                    <div style="background:var(--card2);border:1px solid var(--border2);border-radius:6px;padding:10px 0;text-align:center;color:var(--red);font-weight:600">&minus;</div>
+                    <div style="background:var(--card2);border:1px solid var(--border2);border-radius:6px;padding:10px 0;text-align:center;color:var(--text)">4</div>
+                    <div style="background:var(--card2);border:1px solid var(--border2);border-radius:6px;padding:10px 0;text-align:center;color:var(--text)">5</div>
+                    <div style="background:var(--card2);border:1px solid var(--border2);border-radius:6px;padding:10px 0;text-align:center;color:var(--text)">6</div>
+                    <div style="background:var(--card2);border:1px solid var(--border2);border-radius:6px;padding:10px 0;text-align:center;color:var(--red);font-weight:600">+</div>
+                    <div style="background:var(--card2);border:1px solid var(--border2);border-radius:6px;padding:10px 0;text-align:center;color:var(--text)">1</div>
+                    <div style="background:var(--card2);border:1px solid var(--border2);border-radius:6px;padding:10px 0;text-align:center;color:var(--text)">2</div>
+                    <div style="background:var(--card2);border:1px solid var(--border2);border-radius:6px;padding:10px 0;text-align:center;color:var(--text)">3</div>
+                    <div style="background:var(--red);border-radius:6px;padding:10px 0;text-align:center;color:#fff;font-weight:600;grid-row:span 2">=</div>
+                    <div style="background:var(--card2);border:1px solid var(--border2);border-radius:6px;padding:10px 0;text-align:center;color:var(--text);grid-column:span 2">0</div>
+                    <div style="background:var(--card2);border:1px solid var(--border2);border-radius:6px;padding:10px 0;text-align:center;color:var(--text)">.</div>
+                  </div>
                 </div>
+              </div>
+              <div style="width:140px;border-left:1px solid var(--border2);padding:12px">
+                <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:8px"><div style="font-size:9px;font-weight:600;color:var(--text)">Verlauf</div><div style="font-size:7px;color:var(--muted2)">0 Eintr&auml;ge</div></div>
+                <div style="color:var(--muted2);font-size:8px;font-style:italic;text-align:center;padding:20px 0">Noch kein Verlauf.</div>
               </div>
             </div>
           </div>
@@ -1039,28 +1057,37 @@ body::after{content:'';position:fixed;inset:0;background-image:url("data:image/s
               <div class="sb-section" style="margin-top:6px">EINSTELLUNGEN</div>
               <div class="sb-item active"><div class="sb-item-icon">&#9881;</div>Settings</div>
             </div>
-            <div class="app-content">
+            <div class="app-content" style="overflow-y:auto">
               <div style="padding:10px 14px;border-bottom:1px solid var(--border2)">
-                <div style="font-size:10px;font-weight:600;color:var(--text)">&#9881; Einstellungen</div>
+                <div style="font-size:14px;font-weight:700;color:var(--text)">Settings</div>
               </div>
-              <div style="padding:14px;display:flex;flex-direction:column;gap:10px;font-size:8px">
-                <div style="font-size:9px;font-weight:600;color:var(--red);margin-bottom:2px">Erscheinungsbild</div>
-                <div style="display:flex;align-items:center;justify-content:space-between;background:var(--card2);padding:8px 10px;border-radius:6px;border:1px solid var(--border2)">
-                  <div><div style="color:var(--text);font-weight:500">Akzentfarbe</div><div style="color:var(--muted2);font-size:7px;margin-top:2px">Passe die Hauptfarbe an</div></div>
-                  <div style="display:flex;gap:4px"><div style="width:16px;height:16px;border-radius:50%;background:#8B0000;border:2px solid var(--text)"></div><div style="width:16px;height:16px;border-radius:50%;background:#2563eb"></div><div style="width:16px;height:16px;border-radius:50%;background:#16a34a"></div><div style="width:16px;height:16px;border-radius:50%;background:#9333ea"></div></div>
+              <div style="padding:10px 14px;display:grid;grid-template-columns:1fr 1fr;gap:10px;font-size:8px">
+                <div style="background:var(--card2);border:1px solid var(--border2);border-radius:8px;padding:10px">
+                  <div style="font-size:9px;font-weight:600;color:var(--text);margin-bottom:8px">Profile</div>
+                  <div style="display:flex;flex-direction:column;gap:5px">
+                    <div><div style="color:var(--muted2);font-size:7px">Display Name</div><div style="color:var(--text)">ADMIN</div></div>
+                    <div><div style="color:var(--muted2);font-size:7px">Email</div><div style="color:var(--text);font-size:7px">admin@bycore.app</div></div>
+                  </div>
                 </div>
-                <div style="display:flex;align-items:center;justify-content:space-between;background:var(--card2);padding:8px 10px;border-radius:6px;border:1px solid var(--border2)">
-                  <div><div style="color:var(--text);font-weight:500">Dark Mode</div><div style="color:var(--muted2);font-size:7px;margin-top:2px">Dunkles Erscheinungsbild</div></div>
-                  <div style="width:28px;height:14px;background:var(--red);border-radius:7px;position:relative"><div style="width:10px;height:10px;background:#fff;border-radius:50%;position:absolute;top:2px;right:2px"></div></div>
+                <div style="background:var(--card2);border:1px solid var(--border2);border-radius:8px;padding:10px">
+                  <div style="font-size:9px;font-weight:600;color:var(--text);margin-bottom:8px">Appearance</div>
+                  <div style="margin-bottom:6px"><div style="color:var(--muted2);font-size:7px;margin-bottom:3px">Theme</div><div style="display:flex;gap:4px"><div style="background:var(--red);color:#fff;padding:3px 10px;border-radius:4px;font-size:7px">Dark</div><div style="background:var(--card2);border:1px solid var(--border2);color:var(--text);padding:3px 10px;border-radius:4px;font-size:7px">Light</div></div></div>
+                  <div><div style="color:var(--muted2);font-size:7px;margin-bottom:3px">Accent Color</div><div style="display:flex;gap:3px;flex-wrap:wrap"><div style="width:12px;height:12px;border-radius:50%;background:#8B0000;border:2px solid #fff"></div><div style="width:12px;height:12px;border-radius:50%;background:#2563eb"></div><div style="width:12px;height:12px;border-radius:50%;background:#16a34a"></div><div style="width:12px;height:12px;border-radius:50%;background:#9333ea"></div><div style="width:12px;height:12px;border-radius:50%;background:#e11d48"></div><div style="width:12px;height:12px;border-radius:50%;background:#f97316"></div><div style="width:12px;height:12px;border-radius:50%;background:#0891b2"></div><div style="width:12px;height:12px;border-radius:50%;background:#84cc16"></div></div></div>
+                  <div style="margin-top:6px"><div style="color:var(--muted2);font-size:7px;margin-bottom:3px">Zweite Akzentfarbe</div><div style="display:flex;gap:3px;flex-wrap:wrap"><div style="width:12px;height:12px;border-radius:50%;background:#ef4444"></div><div style="width:12px;height:12px;border-radius:50%;background:#f59e0b"></div><div style="width:12px;height:12px;border-radius:50%;background:#10b981"></div><div style="width:12px;height:12px;border-radius:50%;background:#6366f1"></div><div style="width:12px;height:12px;border-radius:50%;background:#ec4899"></div><div style="width:12px;height:12px;border-radius:50%;background:#14b8a6"></div></div></div>
+                  <div style="margin-top:6px"><div style="color:var(--muted2);font-size:7px;margin-bottom:3px">Uhranzeige</div><div style="height:4px;background:var(--muted2);border-radius:2px;margin-top:3px"><div style="height:100%;width:60%;background:var(--red);border-radius:2px"></div></div></div>
                 </div>
-                <div style="font-size:9px;font-weight:600;color:var(--red);margin-top:6px;margin-bottom:2px">Synchronisation</div>
-                <div style="display:flex;align-items:center;justify-content:space-between;background:var(--card2);padding:8px 10px;border-radius:6px;border:1px solid var(--border2)">
-                  <div><div style="color:var(--text);font-weight:500">Cloud Sync</div><div style="color:var(--muted2);font-size:7px;margin-top:2px">Daten automatisch synchronisieren</div></div>
-                  <div style="width:28px;height:14px;background:var(--red);border-radius:7px;position:relative"><div style="width:10px;height:10px;background:#fff;border-radius:50%;position:absolute;top:2px;right:2px"></div></div>
+                <div style="background:var(--card2);border:1px solid var(--border2);border-radius:8px;padding:10px">
+                  <div style="font-size:9px;font-weight:600;color:var(--text);margin-bottom:8px">Integrations</div>
+                  <div style="display:flex;align-items:center;gap:6px;margin-bottom:4px"><div style="font-size:10px">&#9729;</div><div style="color:var(--text);font-size:8px">Weather City</div></div>
+                  <div style="display:flex;align-items:center;gap:6px"><div style="font-size:10px">&#128279;</div><div style="color:var(--text);font-size:8px">Anmeldung</div></div>
                 </div>
-                <div style="display:flex;align-items:center;justify-content:space-between;background:var(--card2);padding:8px 10px;border-radius:6px;border:1px solid var(--border2)">
-                  <div><div style="color:var(--text);font-weight:500">Auto-Backup</div><div style="color:var(--muted2);font-size:7px;margin-top:2px">T&auml;glich um 02:00 Uhr</div></div>
-                  <div style="width:28px;height:14px;background:var(--border2);border-radius:7px;position:relative"><div style="width:10px;height:10px;background:var(--muted2);border-radius:50%;position:absolute;top:2px;left:2px"></div></div>
+                <div style="background:var(--card2);border:1px solid var(--border2);border-radius:8px;padding:10px">
+                  <div style="font-size:9px;font-weight:600;color:var(--text);margin-bottom:8px">Data</div>
+                  <div style="display:flex;flex-direction:column;gap:4px">
+                    <div style="background:var(--bg2);border:1px solid var(--border2);padding:4px 8px;border-radius:4px;color:var(--text);font-size:7px">Export Backup</div>
+                    <div style="background:var(--bg2);border:1px solid var(--border2);padding:4px 8px;border-radius:4px;color:var(--text);font-size:7px">Import Backup</div>
+                    <div style="background:var(--bg2);border:1px solid var(--border2);padding:4px 8px;border-radius:4px;color:var(--text);font-size:7px">&#128424; Export</div>
+                  </div>
                 </div>
               </div>
             </div>
@@ -1090,8 +1117,8 @@ body::after{content:'';position:fixed;inset:0;background-image:url("data:image/s
 
 <section id="v2">
   <div class="sec-label" style="text-align:center">Coming Soon</div>
-  <h2 class="v2-title">Version 3<br><em style="color:var(--muted)">wird alles &auml;ndern.</em></h2>
-  <p class="v2-sub">Die dritte Version ist in Planung und wird BYCORE auf ein neues Level heben.</p>
+  <h2 class="v2-title">Version 4<br><em style="color:var(--muted)">wird alles &auml;ndern.</em></h2>
+  <p class="v2-sub">Die vierte Version ist in Planung und wird BYCORE auf ein neues Level heben.</p>
   <div class="v2-cards">
     <div class="v2-card v2c"><span>&#129302;</span>AI Integration<span class="v2-badge">BALD</span></div>
     <div class="v2-card v2c"><span>&#129513;</span>Plugin-System<span class="v2-badge">BALD</span></div>
@@ -1236,14 +1263,14 @@ body::after{content:'';position:fixed;inset:0;background-image:url("data:image/s
 <section id="waitlist">
   <div class="wl-glow"></div>
   <div class="wl-box">
-    <div class="sec-label" style="text-align:center">V3 Waitlist</div>
+    <div class="sec-label" style="text-align:center">V4 Waitlist</div>
     <h2 class="wl-title">Sei der<br><em>Erste.</em></h2>
-    <p class="wl-sub">Trag deine E-Mail ein und erfahre als Erster, wenn Version 3 von BYCORE bereit ist.</p>
+    <p class="wl-sub">Trag deine E-Mail ein und erfahre als Erster, wenn Version 4 von BYCORE bereit ist.</p>
     <div class="wl-form" id="wlForm">
       <input class="wl-input" type="email" placeholder="deine@email.de" id="wlEmail"/>
       <button class="wl-btn" id="wlBtn">Jetzt eintragen &rarr;</button>
     </div>
-    <div class="wl-success" id="wlSuccess">&#10003; Du bist dabei &mdash; wir melden uns wenn V3 startet!</div>
+    <div class="wl-success" id="wlSuccess">&#10003; Du bist dabei &mdash; wir melden uns wenn V4 startet!</div>
     <p class="wl-note">Kein Spam. Keine Weitergabe. Nur eine E-Mail.</p>
   </div>
 </section>
@@ -1254,9 +1281,9 @@ body::after{content:'';position:fixed;inset:0;background-image:url("data:image/s
     <span class="foot-logo-text">BYCORE</span>
   </div>
   <div class="foot-links">
-    <a href="#pricing">Download</a><a href="#features-pin">Features</a><a href="#waitlist">V3 Waitlist</a>
+    <a href="#pricing">Download</a><a href="#features-pin">Features</a><a href="#waitlist">V4 Waitlist</a>
   </div>
-  <div class="foot-copy">&copy; 2026 BYCORE V2 &middot; Windows Desktop App</div>
+  <div class="foot-copy">&copy; 2026 BYCORE V3 &middot; Windows Desktop App</div>
 </footer>
 
 <script>
@@ -1327,16 +1354,16 @@ ScrollTrigger.create({
   }
 });
 const feats=[
-  {title:'Dashboard',desc:'Dein täglicher Überblick. Wetter, Termine, Tasks und Quick Actions — alles auf einen Blick.',tag:'HOME',c:'01 / 10'},
-  {title:'Notizen',desc:'Markdown-Editor mit Live-Preview, Volltextsuche und Auto-Save. Deine Gedanken, immer griffbereit.',tag:'PRODUKTIVITÄT',c:'02 / 10'},
-  {title:'Task Manager',desc:'Kanban-Board mit Prioritäten, Fälligkeitsdaten und Filtern. Dein persönlicher Aufgaben-Flow.',tag:'PRODUKTIVITÄT',c:'03 / 10'},
-  {title:'Kalender',desc:'Termine anlegen, verwalten und nie verpassen. Vollständig offline — deine Daten bleiben bei dir.',tag:'PRODUKTIVITÄT',c:'04 / 10'},
-  {title:'Textverarbeitung',desc:'Eigener Texteditor mit Formatierungs-Toolbar — Dokumente schreiben, direkt in BYCORE.',tag:'OFFICE',c:'05 / 10'},
-  {title:'Tabellen',desc:'Spreadsheet mit Formel-Unterstützung wie =SUM — Daten organisieren und berechnen.',tag:'OFFICE',c:'06 / 10'},
-  {title:'Präsentationen',desc:'Eigener Slide-Editor mit Folien-Vorschau — Präsentationen erstellen ohne Extra-App.',tag:'OFFICE',c:'07 / 10'},
-  {title:'Pomodoro + Habits',desc:'25-Minuten-Fokus-Sessions mit Pause und Skip plus tägliche Gewohnheiten tracken.',tag:'TOOLS',c:'08 / 10'},
-  {title:'Rechner',desc:'Wissenschaftlicher Rechner mit Verlauf — schnelle Berechnungen ohne die App zu wechseln.',tag:'TOOLS',c:'09 / 10'},
-  {title:'Settings',desc:'16 Akzentfarben, Dark/Light Mode, Cloud Sync via Supabase und mehr. BYCORE passt sich dir an.',tag:'EINSTELLUNGEN',c:'10 / 10'},
+  {title:'Dashboard',desc:'Komplett neu gedacht — Tasks, Kalender, Pomodoro, Letzte Dateien und Quick Actions auf einen Blick.',tag:'HOME',c:'01 / 10'},
+  {title:'Notizen',desc:'Farbcodierte Notizen mit Kategorien, Favoriten und Schnellsuche. Alles sofort wiederfinden.',tag:'PRODUKTIVITÄT',c:'02 / 10'},
+  {title:'Tasks',desc:'Prioritäten-Filter, Dashboard- und Listen-Ansicht — dein Aufgaben-Flow, komplett überarbeitet.',tag:'PRODUKTIVITÄT',c:'03 / 10'},
+  {title:'Kalender',desc:'Monatsansicht mit Tagesdetails, Event-Erstellung und cleanerem Design. Nie wieder Termine verpassen.',tag:'PRODUKTIVITÄT',c:'04 / 10'},
+  {title:'Dokumente',desc:'Neuer Dokumenten-Editor mit Dateiliste, Toolbar und Speicherfunktion — schreiben direkt in BYCORE.',tag:'OFFICE',c:'05 / 10'},
+  {title:'Tabellen',desc:'Spreadsheet mit Formel-Toolbar (SUM, AVERAGE, COUNT) und erweitertem Grid — Daten professionell verwalten.',tag:'OFFICE',c:'06 / 10'},
+  {title:'Präsentationen',desc:'Folien-Editor mit Vorschau, Toolbar und Präsentations-Modus — alles ohne Extra-App.',tag:'OFFICE',c:'07 / 10'},
+  {title:'Pomodoro',desc:'Überarbeiteter Timer mit Fokus/Pause/Lange-Pause-Slidern und visuellem Fortschrittsring.',tag:'TOOLS',c:'08 / 10'},
+  {title:'Rechner',desc:'Erweiterter Rechner mit Speichertasten, Verlauf-Panel und verbessertem Layout.',tag:'TOOLS',c:'09 / 10'},
+  {title:'Settings',desc:'Profile, Appearance mit Dual-Akzentfarben, Uhranzeige-Slider, Integrations und Data-Export.',tag:'EINSTELLUNGEN',c:'10 / 10'},
 ];
 let cf=0;
 function showFeat(i){
